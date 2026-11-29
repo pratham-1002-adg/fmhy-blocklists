@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 6929
-! Updated: 2026-11-29 02:31:43 UTC
+! Total Rules: 6941
+! Updated: 2026-11-29 11:24:09 UTC
 
 ||0mag.net^
 ||0x00-8191.com^
@@ -1454,6 +1454,7 @@
 ||dailycommercials.com^
 ||dailydungeon.net^
 ||dailymotion.com^
+||dailyorbs.com^
 ||dailyscript.com^
 ||damag.net^
 ||damitv.st^
@@ -1547,6 +1548,7 @@
 ||desitv.to^
 ||desktop.mornye.com^
 ||dessinanime.cc^
+||destinationhome.online^
 ||desu-online.pl^
 ||detodopeliculas.nu^
 ||deutschelyrik.de^
@@ -2710,6 +2712,7 @@
 ||holybooks.com^
 ||home.eapy.io^
 ||home.trebel.io^
+||homeheadquarters.net^
 ||homemovies100.it^
 ||homepower.com^
 ||honto.jp^
@@ -2903,6 +2906,7 @@
 ||israeltv.online^
 ||it-ebooks.info^
 ||itaigi.tw^
+||itasha.live^
 ||itch.io^
 ||itchdb.info^
 ||iteraplay.com^
@@ -2953,6 +2957,7 @@
 ||jfc.org.il^
 ||ji.taioan.org^
 ||jimaku.cc^
+||jinxed.party^
 ||jiosaavn.com^
 ||jjba.lol^
 ||jjba.site^
@@ -3532,6 +3537,7 @@
 ||mangadex.org^
 ||mangadot.net^
 ||mangadot.st^
+||mangadot.to^
 ||mangadraft.com^
 ||mangafire.to^
 ||mangafree.me^
@@ -3683,6 +3689,7 @@
 ||midi-recorder.web.app^
 ||midicities.com^
 ||midloop.net^
+||mightyavengers.net^
 ||mihon.app^
 ||mikanani.me^
 ||mikeyguinness.com^
@@ -4946,6 +4953,7 @@
 ||recommendmeabook.com^
 ||recomp.fyi^
 ||recomphaven.com^
+||recomplauncher.com^
 ||record.club^
 ||recraft.ai^
 ||recroom.network^
@@ -5121,6 +5129,7 @@
 ||roundgames.com^
 ||routinehub.co^
 ||rovr.live^
+||rox.music^
 ||roxiestreams.biz^
 ||roxiestreams.cc^
 ||roxiestreams.info^
@@ -5855,6 +5864,7 @@
 ||tathyakosh.in^
 ||taurine.app^
 ||tavernai.net^
+||taylor.fyi^
 ||tcg.one^
 ||tcgone.net^
 ||tdtchannels.com^
@@ -5943,6 +5953,7 @@
 ||theintrodb.org^
 ||theislam360.com^
 ||thejaspel.itch.io^
+||thelisteningroom.net^
 ||thelotradio.com^
 ||thelounge.chat^
 ||themahjong.com^
@@ -6294,6 +6305,7 @@
 ||umdmusic.com^
 ||ume.to^
 ||un4seen.com^
+||unbound.rip^
 ||uncannyxmen.net^
 ||uncensoredlibrary.com^
 ||unchartify.com^

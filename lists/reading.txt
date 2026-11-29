@@ -2,8 +2,8 @@
 ! Description: E-books, textbooks, comics, manga, light novels, and magazines.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 911
-! Updated: 2026-11-29 02:31:43 UTC
+! Total Rules: 913
+! Updated: 2026-11-29 11:24:09 UTC
 
 ||1lib.sk^
 ||2012books.lardbucket.org^
@@ -483,6 +483,7 @@
 ||mangadex.org^
 ||mangadot.net^
 ||mangadot.st^
+||mangadot.to^
 ||mangafire.to^
 ||mangahere.cc^
 ||mangahub.io^
@@ -520,6 +521,7 @@
 ||meta-press.es^
 ||mgeko.cc^
 ||mgread.io^
+||mightyavengers.net^
 ||mindexpandingbooks.com^
 ||mjl.clarivate.com^
 ||mkissa.to^

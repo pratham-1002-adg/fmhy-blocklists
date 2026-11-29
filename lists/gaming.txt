@@ -2,8 +2,8 @@
 ! Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1101
-! Updated: 2026-11-29 02:31:43 UTC
+! Total Rules: 1106
+! Updated: 2026-11-29 11:24:09 UTC
 
 ||0x00-8191.com^
 ||18xx.games^
@@ -181,6 +181,7 @@
 ||cyadonia.com^
 ||cytoid.io^
 ||dailydungeon.net^
+||dailyorbs.com^
 ||dan-ball.jp^
 ||dancemusic.wtf^
 ||database.lichess.org^
@@ -201,6 +202,7 @@
 ||delicious-fruit.com^
 ||delugerpg.com^
 ||demo.emulatorjs.org^
+||destinationhome.online^
 ||devilutionx.com^
 ||dfworkshop.net^
 ||dialed.gg^
@@ -424,6 +426,7 @@
 ||heyvr.io^
 ||hh.gbdev.io^
 ||higherlowergame.com^
+||homeheadquarters.net^
 ||hordes.io^
 ||hotfix.fun^
 ||hovercats.gg^
@@ -464,6 +467,7 @@
 ||jetholt.com^
 ||jetpunk.com^
 ||jezzamon.itch.io^
+||jinxed.party^
 ||jklm.fun^
 ||joedangerthegame.com^
 ||js13kgames.com^
@@ -792,6 +796,7 @@
 ||rebelwithoutarootcause.com^
 ||recomp.fyi^
 ||recomphaven.com^
+||recomplauncher.com^
 ||recroom.network^
 ||redcoats.io^
 ||redd.it^

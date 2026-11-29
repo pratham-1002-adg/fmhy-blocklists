@@ -2,8 +2,8 @@
 # Description: Music streaming, lossless downloads, rippers, podcasts, and audiobooks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 971
-# Updated: 2026-11-29 02:31:43 UTC
+# Total Rules: 973
+# Updated: 2026-11-29 11:24:09 UTC
 
 1000flights.blogspot.com
 1001albumsgenerator.com
@@ -705,6 +705,7 @@ rockdownload.org
 roland50.studio
 rosegardenmusic.com
 rovr.live
+rox.music
 rpgamers.net
 runabc.sourceforge.io
 russian-records.com
@@ -835,6 +836,7 @@ the-fork.vercel.app
 thecatrave.com
 theclassicalstation.org
 theindierockplaylist.com
+thelisteningroom.net
 thelotradio.com
 themes.rockbox.org
 themesong.app

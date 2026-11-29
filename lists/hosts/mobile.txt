@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 555
-# Updated: 2026-11-29 02:31:43 UTC
+# Total Rules: 557
+# Updated: 2026-11-29 11:24:09 UTC
 
 4pda.to
 5play.org
@@ -362,6 +362,7 @@ netshare.app
 networksurvey.app
 newpipe.net
 newsbang.com
+nexa.mov
 niagaralauncher.com
 nikgapps.com
 node-snapdrop.onrender.com
@@ -522,6 +523,7 @@ tusky.app
 twosapp.com
 twrp.me
 uhuru.photos
+unbound.rip
 unifiedremote.com
 uriel-app.vercel.app
 usenotesgpt.com

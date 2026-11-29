@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1455
-! Updated: 2026-11-29 02:31:43 UTC
+! Total Rules: 1457
+! Updated: 2026-11-29 11:24:09 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -609,6 +609,7 @@
 ||iptv.surf^
 ||iptv.watchott.org^
 ||iptvplayer.stream^
+||itasha.live^
 ||iwm.org.uk^
 ||japanesetorrents.wordpress.com^
 ||jjba.lol^
@@ -1189,6 +1190,7 @@
 ||tastedive.com^
 ||tatakai.app^
 ||tatakai.me^
+||taylor.fyi^
 ||teamup.com^
 ||telegram.dog^
 ||tennojim.xyz^
