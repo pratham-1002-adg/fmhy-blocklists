@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 6941
-# Updated: 2026-11-30 01:31:17 UTC
+# Total Rules: 6951
+# Updated: 2026-11-30 10:56:30 UTC
 
 0mag.net
 0x00-8191.com
@@ -1272,6 +1272,7 @@ clicksud.co
 clicksud.com.in
 client.eaglercraft.win
 climatefiles.com
+clipbox.mov
 clonehero.net
 clonehero.scorespy.online
 closet-picks.com
@@ -2464,10 +2465,12 @@ gingadaddy.com
 git.chefkiss.dev
 git.do.srb2.org
 git.launchpad.net
+git.magicbean.dev
 git.private.coffee
 git.rebelonion.dev
 git.reseam.app
 git.seextended.org
+git.triforceproject.com
 gitea.angry.im
 gitea.com
 gitee.com
@@ -3187,6 +3190,7 @@ krdtv.online
 kreskowkasubs.blogspot.com
 krosbits.in
 krunker.io
+kruon.net
 kryo.to
 ktimusic.blogspot.com
 ktuvit.me
@@ -3423,6 +3427,7 @@ lolmythesis.com
 lolshot.io
 lonelyscreen.com
 longcat.ai
+longshot.magicbean.dev
 lonnrot.net
 loofi.netlify.app
 lookmovie0.to
@@ -3762,6 +3767,7 @@ mmdeploy.readthedocs.io
 mmnt.net
 mmnt.ru
 mmodlist.org
+moanatv.live
 mobian-project.org
 mobile.alphacoders.com
 mobileread.com
@@ -5014,6 +5020,7 @@ repository.alt.ac.uk
 repository.apptesters.org
 repository.duke.edu
 repository.library.brown.edu
+rerace.lol
 rerace.net
 resanance.com
 reseam.app
@@ -6171,6 +6178,7 @@ tria.ge
 triahgames.com
 tribalmixes.com
 tricotism.com
+triforceproject.com
 trikatuka.aknakn.eu
 triode.app
 tripstitch.app
@@ -6228,6 +6236,7 @@ turkce-sesdosyasi.blogspot.com
 turkcealtyazi.org
 turkcesesindir.com
 turkish123.to
+turkish123.wtf
 turkishaudiocenter.com
 turkishtv.co
 turkrutv.net
@@ -6858,6 +6867,7 @@ yomi.to
 yomu-reader.com
 yorku.ca
 yoturkish.com
+yoturkish.to
 you-apps.net
 you-get.org
 you.dj

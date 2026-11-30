@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1106
-# Updated: 2026-11-30 01:31:16 UTC
+# Total Rules: 1111
+# Updated: 2026-11-30 10:56:30 UTC
 
 0x00-8191.com
 18xx.games
@@ -374,6 +374,8 @@ geotastic.net
 geotips.net
 gidd.io
 git.do.srb2.org
+git.magicbean.dev
+git.triforceproject.com
 gitea.com
 glaielgames.com
 glitchify.org
@@ -494,6 +496,7 @@ kongregate.com
 konkr.io
 kosmi.io
 krunker.io
+kruon.net
 kryo.to
 kuku-kube.com
 kuribo64.net
@@ -526,6 +529,7 @@ lofidle.com
 lolbeans.io
 loldle.net
 lolshot.io
+longshot.magicbean.dev
 lostgamer.io
 luanti.org
 lunar-tear.com
@@ -997,6 +1001,7 @@ totaljerkface.com
 totallynormalchess.com
 toughlovearena.com
 triahgames.com
+triforceproject.com
 triviaduel.com
 truffled.lol
 truncate.town

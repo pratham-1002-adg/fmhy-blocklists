@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1681
-! Updated: 2026-11-30 01:31:17 UTC
+! Total Rules: 1683
+! Updated: 2026-11-30 10:56:30 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -1512,6 +1512,7 @@
 ||turkcealtyazi.org^
 ||turkcesesindir.com^
 ||turkish123.to^
+||turkish123.wtf^
 ||turkishaudiocenter.com^
 ||turkishtv.co^
 ||turkrutv.net^
@@ -1666,6 +1667,7 @@
 ||yoda.az^
 ||yodu.org^
 ||yoturkish.com^
+||yoturkish.to^
 ||yoyomanga.com^
 ||yummyanime.tv^
 ||yupmanga.com^

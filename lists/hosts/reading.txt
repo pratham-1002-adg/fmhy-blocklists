@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 913
-# Updated: 2026-11-30 01:31:16 UTC
+# Updated: 2026-11-30 10:56:30 UTC
 
 1lib.sk
 2012books.lardbucket.org

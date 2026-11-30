@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1457
-# Updated: 2026-11-30 01:31:16 UTC
+# Total Rules: 1460
+# Updated: 2026-11-30 10:56:30 UTC
 
 0xdb.org
 111flix.net
@@ -327,6 +327,7 @@ ciniverse.site
 cksub.org
 classics.nascar.com
 classreal.com
+clipbox.mov
 closet-picks.com
 cmvh.lovable.app
 cmvlinks.lovable.app
@@ -744,6 +745,7 @@ mkvbase.site
 mkvdrama.net
 mlblive.net
 mmareplayall.com
+moanatv.live
 modlist.in
 modsyndicate.com
 moonflix.com
@@ -986,6 +988,7 @@ relatedanime.com
 releases.com
 releases.moe
 replay.nontonx.com
+rerace.lol
 rerace.net
 restatus.me
 retroflix.org
