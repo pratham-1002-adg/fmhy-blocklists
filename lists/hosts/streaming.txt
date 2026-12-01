@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1460
-# Updated: 2026-11-30 23:55:02 UTC
+# Total Rules: 1464
+# Updated: 2026-12-01 13:50:48 UTC
 
 0xdb.org
 111flix.net
@@ -213,6 +213,7 @@ azmovies.to
 azseries.org
 b98.tv
 babyanime.top
+backwhentv.com
 baechusquad.download
 bakabt.me
 baked.live
@@ -731,6 +732,7 @@ milkbox.ddns.net
 milkbox.fyi
 milkbox.sytes.net
 milkbox.zapto.org
+mirrors.futx.fs.kg
 mirrors.st
 miru.js.org
 miruro.bz
@@ -974,6 +976,7 @@ redflix.one
 redflix.st
 reedstreams.cc
 reedstreams.link
+reedstreams.pk
 reedstreams.st
 reedstreams.to
 reedstreams.watch
@@ -1028,6 +1031,7 @@ sakusaku.to
 samsungtvplus.com
 savesubs.com
 score808hd.tv
+scorezone.cv
 scorezonetv.live
 screenscape.me
 scripts-onscreen.com
