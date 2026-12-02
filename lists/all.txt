@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 6956
-! Updated: 2026-12-01 13:50:48 UTC
+! Total Rules: 6962
+! Updated: 2026-12-02 12:12:28 UTC
 
 ||0mag.net^
 ||0x00-8191.com^
@@ -892,6 +892,7 @@
 ||bingr.one^
 ||bingr.st^
 ||binsearch.info^
+||bintv.app^
 ||bintv.cc^
 ||bintv.link^
 ||bioline.org.br^
@@ -1446,6 +1447,7 @@
 ||cytu.be^
 ||d.lib.msu.edu^
 ||d10.downloadhub.food^
+||d3.downloadhub.tw^
 ||daddylive.app^
 ||daddylive.li^
 ||daddylive.mov^
@@ -2577,6 +2579,7 @@
 ||grupa-mirai.pl^
 ||grupahatak.pl^
 ||gta-geoguesser.com^
+||gtamusic.fun^
 ||gtaradio.net^
 ||gtav-radio-nine.vercel.app^
 ||gtoons.app^
@@ -4769,6 +4772,7 @@
 ||proxx.app^
 ||proxy.cubari.moe^
 ||ps1fun.com^
+||ps2chd.com^
 ||psa.rip^
 ||psa.wf^
 ||psarips.com^
@@ -5231,6 +5235,7 @@
 ||savesubs.com^
 ||savigames.com^
 ||savpdfviewer.com^
+||sayl.kitaaura.com^
 ||sbenny.com^
 ||sc.maid.zone^
 ||scale.com^
@@ -5418,6 +5423,7 @@
 ||simulradio.info^
 ||sinnerclownceviri.net^
 ||sinsitio.site^
+||sinya.st^
 ||sioyek.info^
 ||siptv.eu^
 ||sirah.xyz^

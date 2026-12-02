@@ -2,8 +2,8 @@
 # Description: Public & private torrent trackers, indexers, and P2P search engines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 104
-# Updated: 2026-12-01 13:50:48 UTC
+# Total Rules: 105
+# Updated: 2026-12-02 12:12:27 UTC
 
 0mag.net
 1337x-status.org
@@ -72,6 +72,7 @@ rutor.is
 rutracker.net
 rutracker.org
 rutracker.wiki
+sayl.kitaaura.com
 scnlog.me
 search.extto.com
 seedboxgui.de

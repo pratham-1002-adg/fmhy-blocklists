@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1464
-# Updated: 2026-12-01 13:50:48 UTC
+# Total Rules: 1467
+# Updated: 2026-12-02 12:12:27 UTC
 
 0xdb.org
 111flix.net
@@ -254,6 +254,7 @@ bingeflix.tv
 bingey.cfd
 bingr.one
 bingr.st
+bintv.app
 bintv.cc
 bintv.link
 blu-ray.com
@@ -356,6 +357,7 @@ cubeflix.org
 cxtvlive.com
 cybermovies.ru
 cytu.be
+d3.downloadhub.tw
 daddylive.app
 daddylive.li
 daddylive.mov
@@ -1068,6 +1070,7 @@ signonscreen.com
 silent-hall-of-fame.org
 simkl.com
 simplyscripts.com
+sinya.st
 siptv.eu
 sleepy.lat
 smacke.net

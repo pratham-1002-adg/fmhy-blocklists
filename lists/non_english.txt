@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1683
-! Updated: 2026-12-01 13:50:48 UTC
+! Total Rules: 1684
+! Updated: 2026-12-02 12:12:28 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -392,6 +392,7 @@
 ||cxtv.com.br^
 ||cyberleninka.ru^
 ||d10.downloadhub.food^
+||d3.downloadhub.tw^
 ||daemonanime.net^
 ||danet.vn^
 ||darklight.to^

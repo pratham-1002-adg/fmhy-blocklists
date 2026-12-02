@@ -2,8 +2,8 @@
 ! Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1111
-! Updated: 2026-12-01 13:50:48 UTC
+! Total Rules: 1112
+! Updated: 2026-12-02 12:12:27 UTC
 
 ||0x00-8191.com^
 ||18xx.games^
@@ -774,6 +774,7 @@
 ||protobowl.com^
 ||proxx.app^
 ||ps1fun.com^
+||ps2chd.com^
 ||psvitavpk.com^
 ||pubmeeple.com^
 ||pufferdle.com^
