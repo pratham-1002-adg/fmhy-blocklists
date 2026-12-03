@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1684
-# Updated: 2026-12-02 12:12:28 UTC
+# Total Rules: 1686
+# Updated: 2026-12-03 15:12:27 UTC
 
 17db.pw
 1flex.org
@@ -664,6 +664,7 @@ git.private.coffee
 gitee.com
 glaz.tv
 glebul.com
+gledaitv.online
 gledajcrtace.rs
 global.toomics.com
 gnula.se
@@ -1243,6 +1244,7 @@ rocketalert.live
 romsenespanol.com
 rtr.ch
 rts.ch
+rtsplaneta.rs
 rtvcplay.co
 rtvs.sk
 ru.com-x.life

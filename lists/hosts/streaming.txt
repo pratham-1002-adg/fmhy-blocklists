@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1467
-# Updated: 2026-12-02 12:12:27 UTC
+# Total Rules: 1480
+# Updated: 2026-12-03 15:12:27 UTC
 
 0xdb.org
 111flix.net
@@ -203,6 +203,7 @@ atlas.hls.lol
 atlasofwonders.com
 atomcentral.com
 audiovault.net
+aurasports.biz
 aurasports.cfd
 aurasports.xyz
 aurorascreen.mov
@@ -248,6 +249,7 @@ bingebang.st
 bingebang.sx
 bingebang.tv
 bingebox.ac
+bingebox.st
 bingeclock.com
 binged.net
 bingeflix.tv
@@ -366,6 +368,7 @@ dailycommercials.com
 dailymotion.com
 dailyscript.com
 damitv.st
+daoban.lol
 darkroom.film
 ddlbase.com
 ddlbase.net
@@ -448,6 +451,7 @@ fcast.org
 fctv33.lat
 fctv33go.beauty
 fctv33go.hair
+fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
 fctv33hd.uno
@@ -509,6 +513,7 @@ foundfootagecritic.com
 fprime.at
 framemovie.online
 framextv.cc
+framextv.fun
 framextv.tech
 framextv.xyz
 free-movies.to
@@ -552,10 +557,12 @@ gptsubtitler.com
 graph.org
 greasyfork.org
 greyboxtv.duckdns.org
+greyboxtv.stream
 greyboxtv.vercel.app
 grindhousedatabase.com
 guides.viren070.me
 guidetv.live
+gurux.sportsguru.st
 hancinema.net
 harbor.elfhosted.com
 harbor.site
@@ -749,6 +756,7 @@ mkvbase.site
 mkvdrama.net
 mlblive.net
 mmareplayall.com
+moanatv.lfmx.app
 moanatv.live
 modlist.in
 modsyndicate.com
@@ -1034,6 +1042,7 @@ samsungtvplus.com
 savesubs.com
 score808hd.tv
 scorezone.cv
+scorezonetv.cv
 scorezonetv.live
 screenscape.me
 scripts-onscreen.com
@@ -1062,6 +1071,7 @@ shout-tv.com
 showbox.media
 showroom-live.com
 showrss.info
+shrooms.llc
 shuttletv.cr
 shuttletv.me
 shuttletv.pk
@@ -1077,6 +1087,7 @@ smacke.net
 smashystream.xyz
 smovies.co
 snowstream.vercel.app
+snugtv.one
 soapgo.to
 soccerfull.net
 solidaritycinema.com
@@ -1178,6 +1189,7 @@ subtitlecat.com
 subtitleone.cc
 subtitletools.com
 subtitlist.com
+subzero.pw
 suggestream.com
 supercartoons.net
 supernova.to
@@ -1452,6 +1464,7 @@ youplex.site
 yourcountdown.to
 youshows.org
 yow.tv
+yt.vyla.cc
 ytch.tv
 yts-subs.com
 yts.gg

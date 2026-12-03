@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 6962
-# Updated: 2026-12-02 12:12:28 UTC
+# Total Rules: 6982
+# Updated: 2026-12-03 15:12:28 UTC
 
 0mag.net
 0x00-8191.com
@@ -715,6 +715,7 @@ audioz.download
 audiozaic.com
 audius.co
 augustocampos.net
+aurasports.biz
 aurasports.cfd
 aurasports.xyz
 auroraoss.com
@@ -885,6 +886,7 @@ bingebang.st
 bingebang.sx
 bingebang.tv
 bingebox.ac
+bingebox.st
 bingeclock.com
 binged.net
 bingeflix.tv
@@ -1118,6 +1120,7 @@ charm.li
 chartmymusic.com
 chartrank.app
 charts.spotify.com
+chat.ankergames.net
 chat.arcee.ai
 chat.deepseek.com
 chat.inceptionlabs.ai
@@ -1470,6 +1473,7 @@ dancemusic.wtf
 danet.vn
 danstore-ms.vercel.app
 danstore.kavangi.co.ke
+daoban.lol
 darkbooks.org
 darklight.to
 darkroom.film
@@ -1604,6 +1608,7 @@ discogc.com
 discografias-completas.org
 discografiascompletas.com
 discogs.com
+discord.autobrr.com
 discord.paperback.moe
 discord.sonicfangameshq.com
 discourse.aosus.org
@@ -2039,6 +2044,7 @@ fcpic.nesbbs.com
 fctv33.lat
 fctv33go.beauty
 fctv33go.hair
+fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
 fctv33hd.uno
@@ -2254,6 +2260,7 @@ fr.downmagaz.net
 framed.wtf
 framemovie.online
 framextv.cc
+framextv.fun
 framextv.tech
 framextv.xyz
 franime.fr
@@ -2487,6 +2494,7 @@ gizmoplex.com
 glaielgames.com
 glaz.tv
 glebul.com
+gledaitv.online
 gledajcrtace.rs
 glimbay.netlify.app
 glitchify.org
@@ -2567,6 +2575,7 @@ greeksubs.net
 greektv.app
 gregcameron.com
 greyboxtv.duckdns.org
+greyboxtv.stream
 greyboxtv.vercel.app
 gridland.doublespeakgames.com
 grimearchive.org
@@ -2600,6 +2609,7 @@ gunguesser.com
 guoxue.com
 guruhitech.com
 gurutv.online
+gurux.sportsguru.st
 gutenberg.ca
 gutenberg.net.au
 gutenberg.org
@@ -3773,6 +3783,7 @@ mmdeploy.readthedocs.io
 mmnt.net
 mmnt.ru
 mmodlist.org
+moanatv.lfmx.app
 moanatv.live
 mobian-project.org
 mobile.alphacoders.com
@@ -3869,6 +3880,7 @@ mp3indirdur.com.tr
 mp3semti.com
 mp3tag.de
 mp4directs.com
+mpvex.vercel.app
 mrkaj.me
 mrkni.tv
 mrqe.com
@@ -4520,6 +4532,7 @@ pinoyalbums.com
 pinoymoviepedia.ru
 pinoymovieshub.cv
 pinoymovieshub.win
+pipepipe.dev
 piperka.net
 pippinbarr.com
 pirataria.link
@@ -5017,6 +5030,7 @@ remanga.org
 remixsearch.net
 remonterletemps.ign.fr
 remove-vocals.com
+removevocals.app
 renovatiorecords.blogspot.com
 repair.wiki
 repec.org
@@ -5162,6 +5176,7 @@ rtorrent-ps.readthedocs.io
 rtorrent.net
 rtr.ch
 rts.ch
+rtsplaneta.rs
 rtvcplay.co
 rtvs.sk
 ru.com-x.life
@@ -5267,6 +5282,7 @@ scorch2000.com
 score808hd.tv
 scoreascore.com
 scorezone.cv
+scorezonetv.cv
 scorezonetv.live
 scottishpoetrylibrary.org.uk
 scp-wiki.wikidot.com
@@ -5388,6 +5404,7 @@ shout-tv.com
 showbox.media
 showroom-live.com
 showrss.info
+shrooms.llc
 shufazidian.com
 shuge.org
 shutterencoder.com
@@ -5481,6 +5498,7 @@ snow-raws.com
 snowfl.com
 snowify.cc
 snowstream.vercel.app
+snugtv.one
 so.11klasov.net
 soapgo.to
 soarxiv.org
@@ -5789,6 +5807,7 @@ subtitlist.com
 subtitrari-noi.ro
 subtitry.net
 subtituladas.com
+subzero.pw
 suckless.org
 sudokuwiki.org
 suggestream.com
@@ -6894,6 +6913,7 @@ youshows.org
 yow.tv
 yoyomanga.com
 ysk-comics.com
+yt.vyla.cc
 ytch.tv
 ytdlnis.org
 ytify.pp.ua

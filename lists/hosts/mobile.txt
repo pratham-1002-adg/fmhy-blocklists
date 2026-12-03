@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 557
-# Updated: 2026-12-02 12:12:27 UTC
+# Total Rules: 559
+# Updated: 2026-12-03 15:12:27 UTC
 
 4pda.to
 5play.org
@@ -346,6 +346,7 @@ moondownload.com
 mornye.com
 morphe-patches.software
 morphe.software
+mpvex.vercel.app
 msi.com
 mt2.cn
 mumuplayer.com
@@ -407,6 +408,7 @@ phwalls.com
 picsart.com
 pikatorrent.com
 pingme.lmno.pk
+pipepipe.dev
 pixomatic.us
 platinmods.com
 playbridge.app
