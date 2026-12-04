@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1480
-! Updated: 2026-12-03 15:12:27 UTC
+! Total Rules: 1482
+! Updated: 2026-12-04 08:45:29 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -948,6 +948,7 @@
 ||primewire.pw^
 ||primewire.zip^
 ||projectjust.xyz^
+||prowlarr.com^
 ||psa.rip^
 ||psa.wf^
 ||psarips.com^
@@ -1082,6 +1083,7 @@
 ||simplyscripts.com^
 ||sinya.st^
 ||siptv.eu^
+||skystream.site^
 ||sleepy.lat^
 ||smacke.net^
 ||smashystream.xyz^

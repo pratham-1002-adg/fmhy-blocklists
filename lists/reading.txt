@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 913
-! Updated: 2026-12-03 15:12:27 UTC
+! Updated: 2026-12-04 08:45:29 UTC
 
 ||1lib.sk^
 ||2012books.lardbucket.org^

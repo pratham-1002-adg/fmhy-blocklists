@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 6982
-! Updated: 2026-12-03 15:12:28 UTC
+! Total Rules: 6986
+! Updated: 2026-12-04 08:45:29 UTC
 
 ||0mag.net^
 ||0x00-8191.com^
@@ -292,6 +292,7 @@
 ||amp3.cc^
 ||ampache.org^
 ||amplitude-soundboard.dan0v.com^
+||amuse-ai.com^
 ||an1.com^
 ||an1me.to^
 ||anara.com^
@@ -4782,6 +4783,7 @@
 ||prompy.me^
 ||proquest.com^
 ||protobowl.com^
+||prowlarr.com^
 ||proxx.app^
 ||proxy.cubari.moe^
 ||ps1fun.com^
@@ -5462,6 +5464,7 @@
 ||skyey2.com^
 ||skymangas.com^
 ||skynovels.net^
+||skystream.site^
 ||sldict.korean.go.kr^
 ||sledujserialy.io^
 ||sledujteto.cz^
@@ -6848,6 +6851,7 @@
 ||xdccmule.org^
 ||xdlab.ru^
 ||xdmovies.com^
+||xed-editor.app^
 ||xfilme.ro^
 ||xgcartoon.com^
 ||xiaobaotv.com^

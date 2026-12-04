@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 559
-# Updated: 2026-12-03 15:12:27 UTC
+# Total Rules: 561
+# Updated: 2026-12-04 08:45:29 UTC
 
 4pda.to
 5play.org
@@ -468,6 +468,7 @@ sideloadly.io
 sidestore.io
 skeetsapp.com
 skula.me
+skystream.site
 smartlauncher.net
 snipd.com
 socket-jb.app
@@ -555,6 +556,7 @@ wmkeyboard.app
 wotaku.wiki
 xda-developers.com
 xdaforums.com
+xed-editor.app
 xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion
 you-apps.net
 ytdlnis.org
