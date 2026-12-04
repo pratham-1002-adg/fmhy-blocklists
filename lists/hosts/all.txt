@@ -2,9 +2,11 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 6986
-# Updated: 2026-12-04 08:45:29 UTC
+# Total Rules: 7000
+# Updated: 2026-12-04 17:39:56 UTC
 
+006947976.xyz
+028426552.xyz
 0mag.net
 0x00-8191.com
 0xdb.org
@@ -33,6 +35,7 @@
 1ddl.org
 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
 1flex.org
+1flow.st
 1gabba.pw
 1jour1film0626.site
 1jour1film0926.cyou
@@ -62,6 +65,7 @@
 247games.com
 24hbook.com
 24livenewspaper.com
+252537486.xyz
 256zw.org
 29a.ch
 2dhive.com
@@ -75,6 +79,7 @@
 3dsroms.org
 3eyedraven.watch
 420.moe
+430117728.xyz
 45cat.com
 473999.net
 4chanmusic.miraheze.org
@@ -200,6 +205,7 @@ ageapp.app
 agedm.io
 agedm.tv
 agent.minimax.io
+agentcraft.dev
 ageratingjuju.com
 aggrocrab.itch.io
 agnai.chat
@@ -475,6 +481,7 @@ anisnatch.cz
 anisnatch.p1y.top
 anisnatch.site
 anisnatch.top
+anisongdb.com
 anistation.top
 anistream.one
 anisurge.lol
@@ -877,6 +884,7 @@ biglybt.com
 bignox.com
 bigpictures.xyz
 bigsoundbank.com
+bikiniflix.xyz
 bilibili.com
 bilibili.tv
 bimiacg14.net
@@ -1204,6 +1212,7 @@ cinejoy.pk
 cinejoy.to
 cinelibre.fr
 cinelibreonline.com
+cinelite.st
 cinelite.xyz
 cinelove.live
 cinema.army
@@ -3460,6 +3469,7 @@ losslessalbums.club
 lostgamer.io
 lostmyspace.com
 lostsongshc.blogspot.com
+loudl.top
 lovo.ai
 lowik.gitverse.site
 loyalbooks.com
@@ -3559,6 +3569,7 @@ mangadex.org
 mangadot.net
 mangadot.st
 mangadot.to
+mangadownloader.cat
 mangadraft.com
 mangafire.to
 mangafree.me
@@ -5560,6 +5571,7 @@ sonicvisualiser.org
 sonniss.com
 sonolus.com
 sonorahq.org
+sonosphere.fm
 sophiesfloorboard.blogspot.com
 sophon.at
 sora-ich.vercel.app
@@ -5778,6 +5790,7 @@ strmfree.st
 strudel.cc
 strumyk.domains
 strumyk.pk
+studio.stepfun.ai
 studyflix.de
 stumfilm.dk
 stumpapp.dev
@@ -5872,6 +5885,7 @@ taiga.moe
 tailieuonthi.edu.vn
 tainiesonline.xyz
 tainio-mania.store
+taizen.moe
 takemetal.org
 taleem360.com
 talkinghands.co.in

@@ -2,12 +2,13 @@
 ! Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 297
-! Updated: 2026-12-04 08:45:29 UTC
+! Total Rules: 299
+! Updated: 2026-12-04 17:39:56 UTC
 
 ||acapella-extractor.com^
 ||addons.mozilla.org^
 ||agent.minimax.io^
+||agentcraft.dev^
 ||agnai.chat^
 ||aider.chat^
 ||aidungeon.com^
@@ -264,6 +265,7 @@
 ||speechmap.ai^
 ||stableaudio.com^
 ||stablehorde.net^
+||studio.stepfun.ai^
 ||suno.com^
 ||sunoaiwiki.com^
 ||sunopull.com^
