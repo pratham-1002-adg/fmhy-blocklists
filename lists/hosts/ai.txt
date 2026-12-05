@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 299
-# Updated: 2026-12-05 00:31:29 UTC
+# Updated: 2026-12-05 08:43:11 UTC
 
 acapella-extractor.com
 addons.mozilla.org
