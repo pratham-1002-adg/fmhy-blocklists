@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1486
-! Updated: 2026-12-05 08:43:11 UTC
+! Total Rules: 1488
+! Updated: 2026-12-05 17:41:36 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -164,6 +164,7 @@
 ||anistream.one^
 ||anisurge.lol^
 ||anitaku.online^
+||anivault.moe^
 ||anivault.tv^
 ||anivibe.live^
 ||aniwatch.icu^
@@ -584,6 +585,7 @@
 ||hianime.help^
 ||hianimes.ru^
 ||highdefdigest.com^
+||hinatatv.site^
 ||hindmoviez.cafe^
 ||historicfilms.com^
 ||hivex.stream^

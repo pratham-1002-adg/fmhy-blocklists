@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7000
-! Updated: 2026-12-05 08:43:11 UTC
+! Total Rules: 7003
+! Updated: 2026-12-05 17:41:36 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -488,6 +488,7 @@
 ||anitaku.online^
 ||anitrend.co^
 ||anitube.in.ua^
+||anivault.moe^
 ||anivault.tv^
 ||anivibe.live^
 ||aniwatch.icu^
@@ -2722,6 +2723,7 @@
 ||highlightsapp.net^
 ||hijala.com^
 ||hikoca.co.uk^
+||hinatatv.site^
 ||hindawi.org^
 ||hindmoviez.cafe^
 ||hindwi.org^
@@ -3175,6 +3177,7 @@
 ||koalabeast.com^
 ||kobold.messy.quest^
 ||koboldai.com^
+||koboldcpp.net^
 ||kodasusaka.com^
 ||koddo.ch^
 ||koddo.to^
