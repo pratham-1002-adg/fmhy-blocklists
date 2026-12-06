@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1686
-# Updated: 2026-12-06 05:28:35 UTC
+# Total Rules: 1688
+# Updated: 2026-12-06 14:37:57 UTC
 
 17db.pw
 1flex.org
@@ -1222,6 +1222,7 @@ rawkuma.net
 rebang.today
 rebeldemule.org
 recantodasletras.com.br
+rectg.com
 redalert.me
 redd.it
 redecanais.af
@@ -1534,6 +1535,7 @@ tvgazeta.com.br
 tvkaista.org
 tvradiozap.eu
 tvrf.online
+tvtun.com
 twirpx.com
 twitcasting.tv
 tzevaadom.co.il

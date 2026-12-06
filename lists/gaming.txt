@@ -2,8 +2,8 @@
 ! Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1113
-! Updated: 2026-12-06 05:28:35 UTC
+! Total Rules: 1114
+! Updated: 2026-12-06 14:37:57 UTC
 
 ||0x00-8191.com^
 ||18xx.games^
@@ -107,6 +107,7 @@
 ||byxatab.com^
 ||c64online.com^
 ||cah4e3.shedevr.org.ru^
+||candies.monster^
 ||cardgame.blinry.org^
 ||cardgames.io^
 ||cardlike.io^

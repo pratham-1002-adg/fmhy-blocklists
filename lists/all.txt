@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7003
-! Updated: 2026-12-06 05:28:35 UTC
+! Total Rules: 7013
+! Updated: 2026-12-06 14:37:57 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -1064,6 +1064,7 @@
 ||campus-fm.com^
 ||canaldoensino.com.br^
 ||canaryarena.ai^
+||candies.monster^
 ||candlapp.com^
 ||candlestream.xyz^
 ||canibinge.com^
@@ -1876,6 +1877,7 @@
 ||elevenlabs.io^
 ||elevenreader.io^
 ||elfehrest.com^
+||elibrary.dev^
 ||elicit.com^
 ||elitetorrent.com^
 ||ellekit.space^
@@ -2874,6 +2876,7 @@
 ||information-superhighway.net^
 ||infotorrent.tnl.one^
 ||inkitt.com^
+||inkserial.live^
 ||inmanga.com^
 ||instafel.mamii.dev^
 ||instant.audio^
@@ -4124,6 +4127,7 @@
 ||nnmclub.to^
 ||no-intro.org^
 ||nocard.cz^
+||nocturne.rip^
 ||nodata.tv^
 ||node-snapdrop.onrender.com^
 ||noel-friedrich.de^
@@ -4251,6 +4255,7 @@
 ||oedb.org^
 ||off.zchr.org^
 ||officialmoviebox.com^
+||offside.st^
 ||ofoct.com^
 ||ofraz.com^
 ||og.trakt.tv^
@@ -4999,6 +5004,7 @@
 ||record.club^
 ||recraft.ai^
 ||recroom.network^
+||rectg.com^
 ||redacted.sh^
 ||redalert.me^
 ||redbull.tv^
@@ -5363,6 +5369,7 @@
 ||send2ereader.net^
 ||senshi.live^
 ||senshi.to^
+||septabee.nekoweb.org^
 ||sequencer.henryfellerhoff.com^
 ||sequencer64.com^
 ||serato.com^
@@ -5643,6 +5650,7 @@
 ||sportarr.net^
 ||sportontv.click^
 ||sportontv.stream^
+||sports4u.st^
 ||sportsbite.org^
 ||sportsindx.st^
 ||sportsurge.st^
@@ -6327,6 +6335,7 @@
 ||tvshows.ac^
 ||tvshows4mobile.org^
 ||tvsubtitles.net^
+||tvtun.com^
 ||twcclassics.com^
 ||twgeema.com^
 ||twilitrealm.dev^
@@ -6926,6 +6935,7 @@
 ||you.radio^
 ||youarelistening.to^
 ||youflex.top^
+||youlyplus.prjktla.my.id^
 ||youplex.cc^
 ||youplex.site^
 ||youraislopbores.me^
