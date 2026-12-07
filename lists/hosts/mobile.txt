@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 561
-# Updated: 2026-12-07 03:41:20 UTC
+# Updated: 2026-12-07 14:34:45 UTC
 
 4pda.to
 5play.org
