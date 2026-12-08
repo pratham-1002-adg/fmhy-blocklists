@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1491
-# Updated: 2026-12-07 14:34:45 UTC
+# Total Rules: 1493
+# Updated: 2026-12-08 03:57:05 UTC
 
 0xdb.org
 111flix.net
@@ -156,6 +156,7 @@ aninami.site
 anineko.to
 anipm.pk
 anipm.tv
+anirena.com
 anisearch.com
 anisnatch.cz
 anisnatch.p1y.top
@@ -1196,6 +1197,7 @@ subsource.net
 substital.com
 subtitld.org
 subtitlecat.com
+subtitlefixer.com
 subtitleone.cc
 subtitletools.com
 subtitlist.com

@@ -2,8 +2,8 @@
 ! Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 561
-! Updated: 2026-12-07 14:34:45 UTC
+! Total Rules: 565
+! Updated: 2026-12-08 03:57:05 UTC
 
 ||4pda.to^
 ||5play.org^
@@ -118,6 +118,7 @@
 ||chefkiss.dev^
 ||chimera.coolstar.org^
 ||cinehd.dev^
+||cinephile.gregoryam.com^
 ||cleanlinks.app^
 ||cloudstream.miraheze.org^
 ||coconut-flavour.com^
@@ -193,6 +194,7 @@
 ||flow-tube.org^
 ||flowapp-website.vercel.app^
 ||flowx.io^
+||fluxer.opentubex.org^
 ||flystream.net^
 ||fmd-foss.org^
 ||fnd.io^
@@ -312,6 +314,7 @@
 ||libretube.dev^
 ||limusic.app^
 ||lineageos.org^
+||linksy.diary.mg^
 ||listy.is^
 ||liteapks.com^
 ||llamalab.com^
@@ -338,6 +341,7 @@
 ||mizuki.to^
 ||mobian-project.org^
 ||mobile.alphacoders.com^
+||mochy.fun^
 ||modules.lsposed.org^
 ||modyolo.com^
 ||moelist.net^

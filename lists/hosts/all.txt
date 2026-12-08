@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7013
-# Updated: 2026-12-07 14:34:46 UTC
+# Total Rules: 7022
+# Updated: 2026-12-08 03:57:05 UTC
 
 006947976.xyz
 028426552.xyz
@@ -337,6 +337,7 @@ anidao.to
 anidap.lol
 anidb.app
 anidb.net
+anidisk.org
 anidl.org
 anidoor.me
 anidream.to
@@ -476,6 +477,7 @@ aniplaylist.com
 aniplus.co
 anipm.pk
 anipm.tv
+anirena.com
 anisearch.com
 anisnatch.cz
 anisnatch.p1y.top
@@ -1231,6 +1233,7 @@ cinematheque.fr
 cinemoas.me
 cinemove.cc
 cinenerdle.app
+cinephile.gregoryam.com
 cinepro.fstream.app
 cineru.lk
 cineruv.website
@@ -1661,6 +1664,7 @@ dlraw.app
 dlxbgame.com
 dm5.com
 dmtalkies.com
+doabooks.org
 doaj.org
 docchi.pl
 docdownloader.com
@@ -2209,6 +2213,7 @@ flowoss.com
 flowtunes.app
 flowx.io
 fluxer.gg
+fluxer.opentubex.org
 fluxradios.com
 fluxtv.cc
 fluxtv.co.uk
@@ -3295,6 +3300,7 @@ legendsworld.net
 lelscanfr.com
 lemmasoft.renai.us
 lemmy.world
+lemon-web.net
 lemonade-server.ai
 lemovie.site
 lendrive.web.id
@@ -3366,6 +3372,7 @@ limusic.app
 lineageos.org
 linerider.com
 link.springer.com
+linksy.diary.mg
 linktr.ee
 linux.do
 linxicon.com
@@ -3807,6 +3814,7 @@ mobian-project.org
 mobile.alphacoders.com
 mobileread.com
 mocha-repository.info
+mochy.fun
 modarchive.org
 modd.io
 moddb.com
@@ -5827,6 +5835,7 @@ substital.com
 subsunacs.net
 subtitld.org
 subtitlecat.com
+subtitlefixer.com
 subtitleone.cc
 subtitles.ajatt.top
 subtitletools.com

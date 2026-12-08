@@ -2,8 +2,8 @@
 ! Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1114
-! Updated: 2026-12-07 14:34:45 UTC
+! Total Rules: 1115
+! Updated: 2026-12-08 03:57:05 UTC
 
 ||0x00-8191.com^
 ||18xx.games^
@@ -511,6 +511,7 @@
 ||leereilly.net^
 ||legendsworld.net^
 ||lemmasoft.renai.us^
+||lemon-web.net^
 ||lettered.io^
 ||letterrankd.com^
 ||levelsharesquare.com^

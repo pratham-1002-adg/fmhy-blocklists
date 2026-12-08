@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1688
-# Updated: 2026-12-07 14:34:46 UTC
+# Total Rules: 1689
+# Updated: 2026-12-08 03:57:05 UTC
 
 17db.pw
 1flex.org
@@ -100,6 +100,7 @@ androeed.ru
 androeed.store
 androidkino.net
 ani-cli-arabic.dev
+anidisk.org
 anidub.pro
 anifilm.net
 anifilm.pro

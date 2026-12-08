@@ -2,8 +2,8 @@
 # Description: E-books, textbooks, comics, manga, light novels, and magazines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 921
-# Updated: 2026-12-07 14:34:45 UTC
+# Total Rules: 922
+# Updated: 2026-12-08 03:57:05 UTC
 
 006947976.xyz
 028426552.xyz
@@ -216,6 +216,7 @@ digitaltransgenderarchive.net
 discoverpoetry.com
 diybookscanner.org
 dl.acm.org
+doabooks.org
 doaj.org
 docdownloader.com
 doku.pub
