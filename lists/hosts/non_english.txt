@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1689
-# Updated: 2026-12-08 03:57:05 UTC
+# Total Rules: 1690
+# Updated: 2026-12-08 15:12:48 UTC
 
 17db.pw
 1flex.org
@@ -1184,6 +1184,7 @@ programasvirtualespc.com
 programmes-radio.com
 projekt-gutenberg.org
 psl.org.pk
+pspkg.com
 punkconpunk.blogspot.com
 purstream.wiki
 pypi.org

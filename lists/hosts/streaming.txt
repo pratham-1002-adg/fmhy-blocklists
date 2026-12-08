@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1493
-# Updated: 2026-12-08 03:57:05 UTC
+# Total Rules: 1497
+# Updated: 2026-12-08 15:12:48 UTC
 
 0xdb.org
 111flix.net
@@ -36,6 +36,7 @@
 7domains.fans
 7movies.ac
 7movies.in
+7movies.mn
 7movies.pro
 7movies.ws
 7plus.com.au
@@ -303,6 +304,7 @@ cinejoy.to
 cinelite.st
 cinelite.xyz
 cinelove.live
+cinelove.top
 cinema.army
 cinemacity.cc
 cinemaos.in
@@ -548,6 +550,7 @@ gestdown.info
 ggflix.live
 ggflix.pro
 ghostflix.st
+ghostflix.top
 git.private.coffee
 gizmoplex.com
 globalfreetv.com
@@ -676,6 +679,7 @@ koddo.ch
 koddo.to
 kodi.tv
 kofi.mov
+koianime.lol
 kontrast.top
 kool.to
 kool.ws

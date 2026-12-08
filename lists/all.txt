@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7022
-! Updated: 2026-12-08 03:57:05 UTC
+! Total Rules: 7028
+! Updated: 2026-12-08 15:12:48 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -104,6 +104,7 @@
 ||7domains.fans^
 ||7movies.ac^
 ||7movies.in^
+||7movies.mn^
 ||7movies.pro^
 ||7movies.ws^
 ||7plus.com.au^
@@ -1219,6 +1220,7 @@
 ||cinelite.st^
 ||cinelite.xyz^
 ||cinelove.live^
+||cinelove.top^
 ||cinema.army^
 ||cinema.com.ph^
 ||cinemacity.cc^
@@ -2487,6 +2489,7 @@
 ||ggflix.pro^
 ||ghisler.com^
 ||ghostflix.st^
+||ghostflix.top^
 ||ghproxy.link^
 ||gidd.io^
 ||gimytw.cc^
@@ -3195,6 +3198,7 @@
 ||koel.dev^
 ||kofi.mov^
 ||koharu.rs^
+||koianime.lol^
 ||kokotv.me^
 ||komga.org^
 ||komiic.com^
@@ -4820,6 +4824,7 @@
 ||psarips.com^
 ||psarips.is^
 ||psl.org.pk^
+||pspkg.com^
 ||pstream.cfd^
 ||pstream.site^
 ||psvitavpk.com^
@@ -6783,6 +6788,7 @@
 ||winmoes.com^
 ||wintools.info^
 ||wisdomlib.org^
+||wish4book.net^
 ||witanime.net^
 ||witanime.site^
 ||witanime.you^
