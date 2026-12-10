@@ -2,8 +2,8 @@
 ! Description: E-books, textbooks, comics, manga, light novels, and magazines.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 923
-! Updated: 2026-12-09 13:09:59 UTC
+! Total Rules: 926
+! Updated: 2026-12-10 04:22:51 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -178,6 +178,8 @@
 ||comics.org^
 ||comicskingdom.com^
 ||comicvine.gamespot.com^
+||comix.li^
+||comix.st^
 ||comix.to^
 ||comix.ws^
 ||commons.libretexts.org^
@@ -543,6 +545,7 @@
 ||myanimelist.net^
 ||myanonamouse.net^
 ||mybrowseraddon.com^
+||mycomix.info^
 ||mysciencework.com^
 ||namicomi.com^
 ||nap.nationalacademies.org^

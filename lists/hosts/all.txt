@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7028
-# Updated: 2026-12-09 13:09:59 UTC
+# Total Rules: 7041
+# Updated: 2026-12-10 04:22:51 UTC
 
 006947976.xyz
 028426552.xyz
@@ -304,6 +304,7 @@ an1.com
 an1me.to
 anara.com
 anarchistfaq.org
+andarium.net
 andersenstories.com
 andersonkenya1.net
 andkon.com
@@ -1056,6 +1057,7 @@ cadenza.org
 cagematch.net
 cah4e3.shedevr.org.ru
 calameo.com
+calciogratis.live
 calf-studio-gear.org
 calibre-ebook.com
 calidadtorrent.com
@@ -1350,6 +1352,8 @@ comics.org
 comics888.com
 comicskingdom.com
 comicvine.gamespot.com
+comix.li
+comix.st
 comix.to
 comix.ws
 commodore.software
@@ -2359,6 +2363,7 @@ fuckdm.ca
 fuegocine.com
 fuel.io
 fukou-da.net
+full90.org
 fullhdfilmizlesene.mx
 fullhdfilmizlesene.now
 fulllengthaudiobooks.com
@@ -2490,6 +2495,7 @@ ggflix.pro
 ghisler.com
 ghostflix.st
 ghostflix.top
+ghostreleases.com
 ghproxy.link
 gidd.io
 gimytw.cc
@@ -3732,6 +3738,9 @@ mfp666.blogspot.com
 mgdb.himitsukichi.com
 mgeko.cc
 mgread.io
+miaw.info
+miaw.ltd
+miaw.tv
 michelf.ca
 microsoft.com
 micyou.top
@@ -3957,6 +3966,7 @@ music-atlas.app
 music-map.com
 music-republic-world-traditional.blogspot.com
 music.163.com
+music.ak1ra.de5.net
 music.com.bd
 music.ishkur.com
 musical-artifacts.com
@@ -4001,6 +4011,7 @@ mybrowseraddon.com
 mycima.gdn
 mycima.gripe
 mycomics.de
+mycomix.info
 mydora.restorativland.org
 mydramalist.com
 myepisodes.com
@@ -4459,6 +4470,7 @@ pandabomber.gg
 pandacd.io
 pandora.com
 pandora.nla.gov.au
+pandownloader.com
 panix.com
 panjabdigilib.org
 panotuner.com
@@ -6259,6 +6271,7 @@ triviaduel.com
 trl.org
 trmanga.com
 tropabrscans.blogspot.com
+trovesearch.org
 troypoint.com
 trsoundtrack.blogspot.com
 trtag.com

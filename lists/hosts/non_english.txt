@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1690
-# Updated: 2026-12-09 13:09:59 UTC
+# Total Rules: 1695
+# Updated: 2026-12-10 04:22:51 UTC
 
 17db.pw
 1flex.org
@@ -306,6 +306,7 @@ burningseries.cx
 bussolaescolar.com.br
 byte.to
 c411.org
+calciogratis.live
 calidadtorrent.com
 callofliberty.fr
 calypsoceviri.com
@@ -988,6 +989,9 @@ meionovels.com
 mes-aides.1jeune1solution.beta.gouv.fr
 metroskop.cz
 mfp666.blogspot.com
+miaw.info
+miaw.ltd
+miaw.tv
 mikanani.me
 militera.org
 minetegn.no
@@ -1118,6 +1122,7 @@ ovovideo.com
 owlook.com.cn
 page.kakao.com
 palcomp3.com.br
+pandownloader.com
 paper.naya.com.np
 papodegordo.com.br
 parsatv.com

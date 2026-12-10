@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1497
-! Updated: 2026-12-09 13:09:59 UTC
+! Total Rules: 1498
+! Updated: 2026-12-10 04:22:51 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -536,6 +536,7 @@
 ||freetvz.com^
 ||fsharetv.co^
 ||fstream.app^
+||full90.org^
 ||fullmatchshows.com^
 ||fullraces.com^
 ||funniermoments.net^

@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 565
-# Updated: 2026-12-09 13:09:59 UTC
+# Total Rules: 566
+# Updated: 2026-12-10 04:22:51 UTC
 
 4pda.to
 5play.org
@@ -29,6 +29,7 @@ altsource.by.lao.sb
 altstore.io
 amaradio.org
 an1.com
+andarium.net
 androeed.ru
 androeed.store
 android-zone.ws

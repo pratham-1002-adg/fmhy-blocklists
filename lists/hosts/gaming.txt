@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1115
-# Updated: 2026-12-09 13:09:59 UTC
+# Total Rules: 1117
+# Updated: 2026-12-10 04:22:51 UTC
 
 0x00-8191.com
 18xx.games
@@ -374,6 +374,7 @@ geohub.gg
 geometas.com
 geotastic.net
 geotips.net
+ghostreleases.com
 gidd.io
 git.do.srb2.org
 git.magicbean.dev
@@ -778,6 +779,7 @@ protobowl.com
 proxx.app
 ps1fun.com
 ps2chd.com
+pspkg.com
 psvitavpk.com
 pubmeeple.com
 pufferdle.com
