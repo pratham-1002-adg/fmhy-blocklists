@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7041
-# Updated: 2026-12-10 04:22:51 UTC
+# Total Rules: 7049
+# Updated: 2026-12-10 19:58:30 UTC
 
 006947976.xyz
 028426552.xyz
@@ -104,6 +104,7 @@
 7domains.fans
 7movies.ac
 7movies.in
+7movies.info
 7movies.mn
 7movies.pro
 7movies.ws
@@ -2194,6 +2195,7 @@ flixer.gd
 flixer.su
 flixfilmplus.de
 flixfusion.cyou
+flixheaven.com
 flixhouse.com
 flixmix.site
 flixquest.beamlak.dev
@@ -4233,6 +4235,7 @@ numb3rs.stream
 nunubook.com
 nunuju.com
 nura.eco
+nuuh.lat
 nuvaporwave.neocities.org
 nuvio-plugin-library.vercel.app
 nuvio.tv
@@ -5056,6 +5059,7 @@ reedstreams.to
 reedstreams.watch
 reedstreams.ws
 reeflix.st
+reelby.st
 reelix.ac
 reelscary.com
 reelzone.icu
@@ -6163,7 +6167,10 @@ tone.yojihan.com
 tone3000.com
 toneandwave.blogspot.com
 tones.wolfram.com
+tonitrus.live
 tonitrus.online
+tonitrus.site
+tonitrus.stream
 tonkacine.watch
 tonocracy.com
 tool.lu
@@ -6816,6 +6823,7 @@ wmkeyboard.app
 woe-industries.itch.io
 wolfmax4k.com
 wolfram.com
+wolftv.st
 wolnelektury.pl
 wonderhowto.com
 woogles.io

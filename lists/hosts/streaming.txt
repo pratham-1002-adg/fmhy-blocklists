@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1498
-# Updated: 2026-12-10 04:22:51 UTC
+# Total Rules: 1506
+# Updated: 2026-12-10 19:58:29 UTC
 
 0xdb.org
 111flix.net
@@ -36,6 +36,7 @@
 7domains.fans
 7movies.ac
 7movies.in
+7movies.info
 7movies.mn
 7movies.pro
 7movies.ws
@@ -493,6 +494,7 @@ flixer.cx
 flixer.gd
 flixer.su
 flixfusion.cyou
+flixheaven.com
 flixhouse.com
 flixmix.site
 flixtrz.com
@@ -870,6 +872,7 @@ ntvs.cx
 ntvx.link
 nukkard.com
 numb3rs.stream
+nuuh.lat
 nuvio-plugin-library.vercel.app
 nuvio.tv
 nuvio.wiki
@@ -1006,6 +1009,7 @@ reedstreams.to
 reedstreams.watch
 reedstreams.ws
 reeflix.st
+reelby.st
 reelix.ac
 reelscary.com
 reelzone.icu
@@ -1281,7 +1285,10 @@ tokyoinsider.com
 tokyotosho.info
 tokyvideo.com
 tom-moroney.com
+tonitrus.live
 tonitrus.online
+tonitrus.site
+tonitrus.stream
 tonkacine.watch
 toonamiaftermath.com
 toontales.net
@@ -1451,6 +1458,7 @@ willow.arlen.icu
 willowmovies.com
 withsubtitles.com
 wiztorrent.com
+wolftv.st
 worldfree4u.expert
 worldfree4u.gd
 worldfree4u.moe
