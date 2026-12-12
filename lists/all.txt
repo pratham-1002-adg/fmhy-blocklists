@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7063
-! Updated: 2026-12-12 03:33:31 UTC
+! Total Rules: 7065
+! Updated: 2026-12-12 19:12:19 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -5877,6 +5877,7 @@
 ||subtitrari-noi.ro^
 ||subtitry.net^
 ||subtituladas.com^
+||subvault.tv^
 ||subzero.pw^
 ||suckless.org^
 ||sudokuwiki.org^
@@ -7001,6 +7002,7 @@
 ||ytiz.xyz^
 ||yts-subs.com^
 ||yts.gg^
+||yts.pw^
 ||ytsproxies.com^
 ||ytsubdl.com^
 ||yucata.de^

@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1516
-# Updated: 2026-12-12 03:33:31 UTC
+# Total Rules: 1518
+# Updated: 2026-12-12 19:12:18 UTC
 
 0xdb.org
 111flix.net
@@ -1219,6 +1219,7 @@ subtitlefixer.com
 subtitleone.cc
 subtitletools.com
 subtitlist.com
+subvault.tv
 subzero.pw
 suggestream.com
 supercartoons.net
@@ -1504,6 +1505,7 @@ yt.vyla.cc
 ytch.tv
 yts-subs.com
 yts.gg
+yts.pw
 ytsproxies.com
 ytsubdl.com
 yukisubs.wordpress.com
