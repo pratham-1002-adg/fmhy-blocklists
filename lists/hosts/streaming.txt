@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1506
-# Updated: 2026-12-11 10:01:30 UTC
+# Total Rules: 1516
+# Updated: 2026-12-12 03:33:31 UTC
 
 0xdb.org
 111flix.net
@@ -361,6 +361,7 @@ corsflix.net
 cosectv.com
 countdown.tv
 crichd.at
+crichd.es
 crimsonfansubs.com
 cringemdb.com
 cubeflix.org
@@ -415,6 +416,7 @@ dramahq.tv
 dramanice.boo
 driftly.live
 duafile.net
+dubmorrow.com
 dulo.cx
 dulo.mov
 dvdeez.top
@@ -459,6 +461,7 @@ fcast.org
 fctv33.lat
 fctv33go.beauty
 fctv33go.hair
+fctv33go.quest
 fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
@@ -490,6 +493,7 @@ fliker.freebuff.app
 flikhub.net
 flive.cc.cd
 flive.dpdns.org
+flive.st
 flixer.cx
 flixer.gd
 flixer.su
@@ -527,12 +531,14 @@ framextv.tech
 framextv.xyz
 free-movies.to
 freef1-live.vercel.app
+freef1.online
 freegreatmovies.com
 freeintertv.com
 freekz.to
 freestreams-live1a.pk
 freestreams-live1h.pk
 freestreams-live1j.pk
+freestreams-live1k.pk
 freesub.live
 freetvgarden.com
 freetvz.com
@@ -598,6 +604,7 @@ historicfilms.com
 hivex.stream
 hkmdb.com
 hollymoviehd.cc
+holodex.net
 homemovies100.it
 hoofoot.com
 hoofoot.net
@@ -607,6 +614,7 @@ hotflix.to
 huh.xdmovies.wtf
 huhu.to
 huntleyarchives.com
+hydrahd.app
 hydrahd.com
 hydrahd.gd
 hydrahd.info
@@ -783,6 +791,7 @@ movie-sync-app.web.app
 moviebite.org
 moviebox.co
 movieboxonline.net
+movieclip.co.uk
 movielens.org
 movieloci.com
 moviemistakes.com
@@ -1264,6 +1273,7 @@ thewiki.moe
 thewutangcollection.com
 theyshootpictures.com
 theyshootzombies.com
+thugtv.cc
 thugtv.online
 thugtv.st
 tiii.me

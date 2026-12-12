@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1695
-! Updated: 2026-12-11 10:01:30 UTC
+! Total Rules: 1696
+! Updated: 2026-12-12 03:33:31 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -446,6 +446,7 @@
 ||dizipal1453.com^
 ||dizipal1803.com^
 ||diziyo.so^
+||diziyou.love^
 ||diziyou.one^
 ||djpunjab.is^
 ||dl-zip.com^

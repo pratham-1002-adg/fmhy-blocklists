@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7049
-# Updated: 2026-12-11 10:01:30 UTC
+# Total Rules: 7063
+# Updated: 2026-12-12 03:33:31 UTC
 
 006947976.xyz
 028426552.xyz
@@ -1324,6 +1324,7 @@ cno.to
 cobalt.directory
 cobalt.tools
 coconut-flavour.com
+code.getflourish.org
 codecpack.co
 codehaus.wohlsoft.ru
 codenames.game
@@ -1429,6 +1430,7 @@ create.wan.video
 creativenovels.com
 creativetechguy.com
 crichd.at
+crichd.es
 crimsonfansubs.com
 cringemdb.com
 crisanimex.com
@@ -1654,6 +1656,7 @@ dizilla.to
 dizipal1453.com
 dizipal1803.com
 diziyo.so
+diziyou.love
 diziyou.one
 djpunjab.is
 dl-zip.com
@@ -1788,6 +1791,7 @@ dsc.gg
 duafile.net
 duanjuhk.com
 dublab.com
+dubmorrow.com
 dubolt.com
 dulo.cx
 dulo.mov
@@ -2068,6 +2072,7 @@ fcpic.nesbbs.com
 fctv33.lat
 fctv33go.beauty
 fctv33go.hair
+fctv33go.quest
 fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
@@ -2189,6 +2194,7 @@ fliphtml5.aivaded.com
 fliphtml5.com
 flive.cc.cd
 flive.dpdns.org
+flive.st
 flix.quest
 flixer.cx
 flixer.gd
@@ -2307,6 +2313,7 @@ freecomputerbooks.com
 freeconvert.com
 freedosgames.de
 freef1-live.vercel.app
+freef1.online
 freeformradio.directory
 freefullpdf.com
 freegames.org
@@ -2336,6 +2343,7 @@ freesoundslibrary.com
 freestreams-live1a.pk
 freestreams-live1h.pk
 freestreams-live1j.pk
+freestreams-live1k.pk
 freesub.live
 freetogame.com
 freetouse.com
@@ -2757,6 +2765,7 @@ hoc10.vn
 hoerspielprojekt.de
 hollowearthradio.org
 hollymoviehd.cc
+holodex.net
 holybooks.com
 home.eapy.io
 home.trebel.io
@@ -2803,6 +2812,7 @@ huya.com
 hvsc.c64.org
 hybrid-analysis.com
 hydraapp.io
+hydrahd.app
 hydrahd.com
 hydrahd.gd
 hydrahd.info
@@ -2899,6 +2909,7 @@ instant.audio
 instant.io
 intechopen.com
 intellectual.insprill.net
+intelligence.ai
 internet-radio.com
 internetcheckpoint.page
 interview.orpheus.network
@@ -3862,6 +3873,7 @@ moondownload.com
 moonflix.com
 moonflix.website
 moonphaseradio.com
+mooshieui.com
 moovie.fun
 mope.io
 mopidy.com
@@ -3885,6 +3897,7 @@ movie2k.cx
 moviebite.org
 moviebox.co
 movieboxonline.net
+movieclip.co.uk
 moviedle.xyz
 moviedrive.hu
 movielens.org
@@ -6105,6 +6118,7 @@ thoriumreader.com
 thoughtco.com
 threads.com
 threelettersgame.com
+thugtv.cc
 thugtv.online
 thugtv.st
 thunderapp.dev
