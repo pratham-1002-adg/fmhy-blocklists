@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1518
-! Updated: 2026-12-12 19:12:18 UTC
+! Total Rules: 1521
+! Updated: 2026-12-13 08:03:21 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -256,6 +256,7 @@
 ||bingebang.tv^
 ||bingebox.ac^
 ||bingebox.st^
+||bingebox24.org^
 ||bingeclock.com^
 ||binged.net^
 ||bingeflix.tv^
@@ -287,6 +288,7 @@
 ||chillflix.lol^
 ||cine-nest-nine.vercel.app^
 ||cine.su^
+||cine2am.org^
 ||cineapse.net^
 ||cinebros.net^
 ||cineby.gdn^
@@ -1233,6 +1235,7 @@
 ||syncler.net^
 ||taiga.moe^
 ||taizen.moe^
+||take2tv.org^
 ||talpasearch.com^
 ||tap4sport.ci^
 ||tap4sport.link^

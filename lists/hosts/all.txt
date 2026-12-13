@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7065
-# Updated: 2026-12-12 19:12:19 UTC
+# Total Rules: 7068
+# Updated: 2026-12-13 08:03:21 UTC
 
 006947976.xyz
 028426552.xyz
@@ -902,6 +902,7 @@ bingebang.sx
 bingebang.tv
 bingebox.ac
 bingebox.st
+bingebox24.org
 bingeclock.com
 binged.net
 bingeflix.tv
@@ -1195,6 +1196,7 @@ cindyvallar.com
 cine-nest-nine.vercel.app
 cine.su
 cine24h.online
+cine2am.org
 cineapse.net
 cineaste.co.kr
 cineblog01.red
@@ -5941,6 +5943,7 @@ tailieuonthi.edu.vn
 tainiesonline.xyz
 tainio-mania.store
 taizen.moe
+take2tv.org
 takemetal.org
 taleem360.com
 talkinghands.co.in
