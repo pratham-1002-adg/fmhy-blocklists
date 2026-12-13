@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 926
-# Updated: 2026-12-13 08:03:21 UTC
+# Updated: 2026-12-13 23:58:22 UTC
 
 006947976.xyz
 028426552.xyz

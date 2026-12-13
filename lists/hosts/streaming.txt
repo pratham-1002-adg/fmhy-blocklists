@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1521
-# Updated: 2026-12-13 08:03:21 UTC
+# Total Rules: 1522
+# Updated: 2026-12-13 23:58:22 UTC
 
 0xdb.org
 111flix.net
@@ -286,6 +286,7 @@ channelsurfer.tv
 chiaki.site
 chicagofilmarchives.org
 chillflix.lol
+chillnight.cc
 cine-nest-nine.vercel.app
 cine.su
 cine2am.org

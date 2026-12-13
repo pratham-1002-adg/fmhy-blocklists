@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7068
-# Updated: 2026-12-13 08:03:21 UTC
+# Total Rules: 7069
+# Updated: 2026-12-13 23:58:22 UTC
 
 006947976.xyz
 028426552.xyz
@@ -1172,6 +1172,7 @@ chiark.greenend.org.uk
 chicagofilmarchives.org
 chii.in
 chillflix.lol
+chillnight.cc
 chillouts.com
 chimera.coolstar.org
 chinafirewalltest.com
