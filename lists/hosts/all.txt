@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7069
-# Updated: 2026-12-13 23:58:22 UTC
+# Total Rules: 7080
+# Updated: 2026-12-14 13:08:37 UTC
 
 006947976.xyz
 028426552.xyz
@@ -103,6 +103,7 @@
 720pier.ru
 7domains.fans
 7movies.ac
+7movies.fyi
 7movies.in
 7movies.info
 7movies.mn
@@ -284,6 +285,7 @@ althub.co.za
 altmusictv.com
 altsource.by.lao.sb
 altstore.io
+amambient.com
 amaradio.org
 amarboi.com
 amarbooks.org
@@ -292,6 +294,7 @@ amberflix.xyz
 ambicular.com
 ambieapp.com
 ambient-mixer.com
+ambientmodern.com
 ambientsleepingpill.com
 ambiph.one
 amenzb.moe
@@ -2711,6 +2714,7 @@ hdmixtapes.org
 hdmovieshub.fyi
 hdmoviez.name
 hdmozi.hu
+hdplay4u.tv
 hdtoday.com.tr
 hearhear.fm
 heavenmanga.com
@@ -3273,6 +3277,7 @@ kusonime.com
 kvaesitso.mm20.de
 kvraudio.com
 kworb.net
+kx.studio
 kylecorry.com
 kyren.moe
 kyutai.org
@@ -3520,6 +3525,7 @@ lrepacks.net
 lsfdico.injs-metz.fr
 lsq-fr.ca
 luanti.org
+lucid-toolkit.org
 lucida.to
 luciferdonghua.in
 ludditus.com
@@ -3701,6 +3707,7 @@ mdk.cab
 mdpi.com
 measuringpolyphony.org
 medeberiya.net
+media.tung.download
 mediafiretrend.com
 mediasetinfinity.mediaset.it
 mediathekview.de
@@ -3893,6 +3900,7 @@ mothdex.net
 motomundo.net
 moum.top
 movi.pk
+movi47.site
 movie-censorship.com
 movie-locations.com
 movie-sync-app.web.app
@@ -5147,6 +5155,7 @@ retrozone.co
 revanced.app
 revista-programar.info
 revoldiv.com
+rexagames.com
 rexdl.com
 rgfootball.net
 rhcplivearchive.com
@@ -5685,6 +5694,7 @@ spin.moe
 spinneretrepacks.qzz.io
 split-tv.co.il
 splix.io
+sploder.net
 spnmanga.com
 spoilerplus.tv
 spojenka.cz
@@ -5773,6 +5783,7 @@ stigstream.ru
 stillgrid.app
 stockholmskallan.stockholm.se
 stokourbeti.online
+stokourbeti.top
 store.rg-adguard.net
 store.steampowered.com
 store.wyzie.io

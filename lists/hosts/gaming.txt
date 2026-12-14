@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1117
-# Updated: 2026-12-13 23:58:22 UTC
+# Total Rules: 1119
+# Updated: 2026-12-14 13:08:37 UTC
 
 0x00-8191.com
 18xx.games
@@ -830,6 +830,7 @@ retroreversing.com
 retrospec.sgn.net
 retrostic.com
 retrozone.co
+rexagames.com
 rhythm-plus.com
 rhythmplus.io
 richup.io
@@ -927,6 +928,7 @@ spatial.io
 spectrumcomputing.co.uk
 spinneretrepacks.qzz.io
 splix.io
+sploder.net
 sporcle.com
 spotle.io
 sprawlcrawl.com

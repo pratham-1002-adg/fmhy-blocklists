@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1522
-! Updated: 2026-12-13 23:58:22 UTC
+! Total Rules: 1526
+! Updated: 2026-12-14 13:08:37 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -35,6 +35,7 @@
 ||720pier.ru^
 ||7domains.fans^
 ||7movies.ac^
+||7movies.fyi^
 ||7movies.in^
 ||7movies.info^
 ||7movies.mn^
@@ -594,6 +595,7 @@
 ||hdhub4u.fr^
 ||hdmovieshub.fyi^
 ||hdmoviez.name^
+||hdplay4u.tv^
 ||hdtoday.com.tr^
 ||hexa.su^
 ||hi10anime.com^
@@ -752,6 +754,7 @@
 ||matchora.to^
 ||mdblist.com^
 ||medeberiya.net^
+||media.tung.download^
 ||megacartoons.net^
 ||meguanime.com^
 ||meiji.filmarchives.jp^
@@ -788,6 +791,7 @@
 ||moonflix.website^
 ||moovie.fun^
 ||motomundo.net^
+||movi47.site^
 ||movie-censorship.com^
 ||movie-locations.com^
 ||movie-sync-app.web.app^

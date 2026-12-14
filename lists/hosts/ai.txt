@@ -2,8 +2,8 @@
 # Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 302
-# Updated: 2026-12-13 23:58:22 UTC
+# Total Rules: 303
+# Updated: 2026-12-14 13:08:37 UTC
 
 acapella-extractor.com
 addons.mozilla.org
@@ -180,6 +180,7 @@ lollms.com
 longcat.ai
 loras.dev
 lovo.ai
+lucid-toolkit.org
 lumalabs.ai
 lumiverse.chat
 lumo.proton.me
