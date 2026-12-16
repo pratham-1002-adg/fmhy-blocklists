@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1533
-# Updated: 2026-12-16 04:55:04 UTC
+# Total Rules: 1536
+# Updated: 2026-12-16 15:45:04 UTC
 
 0xdb.org
 111flix.net
@@ -211,6 +211,7 @@ atomcentral.com
 audiovault.net
 aurasports.biz
 aurasports.cfd
+aurasports.live
 aurasports.xyz
 aurorascreen.mov
 aurorascreen.org
@@ -637,6 +638,7 @@ images.defence.gov.au
 imcdb.org
 imdb.com
 imfdb.org
+imovies.st
 imsdb.com
 index.fansubcar.tel
 indexsubtitle.cc
@@ -1202,6 +1204,7 @@ streamwatch.online
 stremio-addons.net
 stremio.ar0.eu
 stremio.com
+stremioorigin.com
 strexoplayer.onrender.com
 strims24.pl
 strims24.st

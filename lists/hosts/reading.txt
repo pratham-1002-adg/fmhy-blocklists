@@ -2,8 +2,8 @@
 # Description: E-books, textbooks, comics, manga, light novels, and magazines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 926
-# Updated: 2026-12-16 04:55:04 UTC
+# Total Rules: 927
+# Updated: 2026-12-16 15:45:04 UTC
 
 006947976.xyz
 028426552.xyz
@@ -154,6 +154,7 @@ charm.li
 chemistry.com.pk
 chessprogramming.org
 chiark.greenend.org.uk
+chikari.moe
 chinarxiv.org
 chroniclingamerica.loc.gov
 chunkr.ai

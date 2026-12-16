@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7087
-! Updated: 2026-12-16 04:55:04 UTC
+! Total Rules: 7091
+! Updated: 2026-12-16 15:45:04 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -734,6 +734,7 @@
 ||augustocampos.net^
 ||aurasports.biz^
 ||aurasports.cfd^
+||aurasports.live^
 ||aurasports.xyz^
 ||auroraoss.com^
 ||aurorascreen.mov^
@@ -1174,6 +1175,7 @@
 ||chiark.greenend.org.uk^
 ||chicagofilmarchives.org^
 ||chii.in^
+||chikari.moe^
 ||chillflix.lol^
 ||chillnight.cc^
 ||chillouts.com^
@@ -2890,6 +2892,7 @@
 ||imfdb.org^
 ||imissmycafe.com^
 ||imisstheoffice.eu^
+||imovies.st^
 ||impactor.claration.dev^
 ||implayer.tv^
 ||imploded.com^
@@ -5851,6 +5854,7 @@
 ||stremio-addons.net^
 ||stremio.ar0.eu^
 ||stremio.com^
+||stremioorigin.com^
 ||strexoplayer.onrender.com^
 ||strflow.app^
 ||strims24.pl^

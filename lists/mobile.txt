@@ -2,8 +2,8 @@
 ! Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 567
-! Updated: 2026-12-16 04:55:04 UTC
+! Total Rules: 568
+! Updated: 2026-12-16 15:45:04 UTC
 
 ||4pda.to^
 ||5play.org^
@@ -488,6 +488,7 @@
 ||spotivity.me^
 ||stats.fm^
 ||stremio.com^
+||stremioorigin.com^
 ||strexoplayer.onrender.com^
 ||strflow.app^
 ||super-productivity.com^
