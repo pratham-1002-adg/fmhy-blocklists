@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7080
-# Updated: 2026-12-15 10:55:25 UTC
+# Total Rules: 7087
+# Updated: 2026-12-16 04:55:04 UTC
 
 006947976.xyz
 028426552.xyz
@@ -1253,6 +1253,7 @@ cinestream.info
 cinestream.kje.us
 cinestream.studio
 cinestream2.kje.us
+cinetaro.mov
 cinetaro.to
 cinetimes.org
 cinetrii.com
@@ -1459,6 +1460,7 @@ cubari.moe
 cubeflix.org
 cubyz.net
 cue.tools
+cuebox.tv
 cultura.uol.com.br
 culturaacademica.com.br
 curio.scene.org
@@ -1475,6 +1477,7 @@ cyberleninka.ru
 cybermovies.ru
 cybrox.pro
 cylinders.library.ucsb.edu
+cyneva.space
 cyrisia.com
 cytoid.io
 cytu.be
@@ -4030,6 +4033,7 @@ myabandonware.com
 myal.vercel.app
 myanime.live
 myanimelist.net
+myanimeroll.in
 myanonamouse.net
 myasiantv.com.bz
 myboerse.bz
@@ -4190,6 +4194,7 @@ nomic.ai
 nomorflix.cc
 nomorflix.com
 nonograms.org
+nontonflix.com
 noor-book.com
 noosfere.org
 nopaystation.com
@@ -4198,6 +4203,7 @@ noslivres.net
 nostalgiktv.org
 notebin.de
 notesplus.com
+notflixtv.com
 nothing-to-watch.port80.ch
 notrisfoes.com
 notscare.me
@@ -6522,6 +6528,7 @@ vedabase.io
 veduca.org
 veed.io
 vegamovies.market
+vegaplay.im
 vegetatv.duckdns.org
 venge.io
 venuevault.live

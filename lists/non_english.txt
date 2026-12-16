@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1697
-! Updated: 2026-12-15 10:55:25 UTC
+! Total Rules: 1698
+! Updated: 2026-12-16 04:55:04 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -1041,6 +1041,7 @@
 ||music.163.com^
 ||music.com.bd^
 ||mxplayer.in^
+||myanimeroll.in^
 ||myboerse.bz^
 ||mycima.gdn^
 ||mycima.gripe^

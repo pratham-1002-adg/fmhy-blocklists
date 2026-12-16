@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1526
-# Updated: 2026-12-15 10:55:25 UTC
+# Total Rules: 1533
+# Updated: 2026-12-16 04:55:04 UTC
 
 0xdb.org
 111flix.net
@@ -326,6 +326,7 @@ cineshine.org
 cinestream.kje.us
 cinestream.studio
 cinestream2.kje.us
+cinetaro.mov
 cinetaro.to
 cinetimes.org
 cinetrii.com
@@ -369,8 +370,10 @@ crichd.es
 crimsonfansubs.com
 cringemdb.com
 cubeflix.org
+cuebox.tv
 cxtvlive.com
 cybermovies.ru
+cyneva.space
 cytu.be
 d3.downloadhub.tw
 daddylive.app
@@ -872,7 +875,9 @@ noirx.live
 noirx.me
 nomorflix.cc
 nomorflix.com
+nontonflix.com
 notebin.de
+notflixtv.com
 nothing-to-watch.port80.ch
 notscare.me
 novahd.cc
@@ -1376,6 +1381,7 @@ vaultplayer.co.uk
 vavoo.to
 veed.io
 vegamovies.market
+vegaplay.im
 vegetatv.duckdns.org
 venuevault.live
 vidbox.dev
@@ -1518,6 +1524,7 @@ ytsproxies.com
 ytsubdl.com
 yukisubs.wordpress.com
 yumezone.live
+zangetsu.online
 zanix.tr
 zen-bu.cc
 zencine.org
