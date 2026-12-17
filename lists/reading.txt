@@ -2,8 +2,8 @@
 ! Description: E-books, textbooks, comics, manga, light novels, and magazines.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 927
-! Updated: 2026-12-17 02:57:26 UTC
+! Total Rules: 928
+! Updated: 2026-12-17 09:20:43 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -528,6 +528,7 @@
 ||mdpi.com^
 ||medibang.com^
 ||medrxiv.org^
+||meguanime.com^
 ||mendeley.com^
 ||meta-press.es^
 ||mgeko.cc^

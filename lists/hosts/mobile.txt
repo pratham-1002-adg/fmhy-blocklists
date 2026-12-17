@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 568
-# Updated: 2026-12-17 02:57:27 UTC
+# Total Rules: 570
+# Updated: 2026-12-17 09:20:43 UTC
 
 4pda.to
 5play.org
@@ -99,6 +99,7 @@ bear.app
 beatboss.thevolecitor.qzz.io
 beeper.com
 beeswax.getflourish.org
+bergelmir.mantton.com
 beta.syncler.net
 bignox.com
 bitchord.kushagrasingh.in
@@ -388,6 +389,7 @@ octogram.me
 onejailbreak.com
 onionbrowser.com
 openbubbles.app
+openminis.app
 opentubex.org
 openvibe.social
 orangefox.download

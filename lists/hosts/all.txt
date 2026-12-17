@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7091
-# Updated: 2026-12-17 02:57:27 UTC
+# Total Rules: 7097
+# Updated: 2026-12-17 09:20:43 UTC
 
 006947976.xyz
 028426552.xyz
@@ -483,6 +483,7 @@ aniplaylist.com
 aniplus.co
 anipm.pk
 anipm.tv
+aniraku.tech
 anirena.com
 anisearch.com
 anisnatch.cz
@@ -514,6 +515,7 @@ anixohindi.cc
 anixtv.in
 anixtv.us.cc
 anixx.fun
+aniyan.to
 anizm.net
 anizone.to
 ankergames.net
@@ -850,6 +852,7 @@ bemuse.ninja
 bengaliebook.com
 benoitessiambre.com
 bensound.com
+bergelmir.mantton.com
 bespokesynth.com
 best-moviez.ws
 bestcrosswords.com
@@ -1724,6 +1727,7 @@ dominioshdfull.com
 donghua4k.net
 donghuastream.org
 dongmanmanhua.cn
+donkey.to
 donnons.org
 donotcall.gov
 donotnotify.com
@@ -4154,6 +4158,7 @@ nextwork.cc
 nfb.ca
 nfl-replays.com
 nfl-video.com
+nflixtv.cc
 nfodb.net.ru
 nfsa.gov.au
 ng-tech.icu
@@ -4413,6 +4418,7 @@ openmaktaba.com
 openmd.com
 openmedialibrary.com
 openmhz.com
+openminis.app
 openml.org
 openmpt.org
 openmw.org

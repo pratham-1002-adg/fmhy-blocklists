@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1536
-! Updated: 2026-12-17 02:57:26 UTC
+! Total Rules: 1540
+! Updated: 2026-12-17 09:20:43 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -159,6 +159,7 @@
 ||anineko.to^
 ||anipm.pk^
 ||anipm.tv^
+||aniraku.tech^
 ||anirena.com^
 ||anisearch.com^
 ||anisnatch.cz^
@@ -182,6 +183,7 @@
 ||anixtv.in^
 ||anixtv.us.cc^
 ||anixx.fun^
+||aniyan.to^
 ||anizone.to^
 ||anton.likesyou.org^
 ||anv.to^
@@ -411,6 +413,7 @@
 ||docs.wyzie.ru^
 ||donghua4k.net^
 ||donghuastream.org^
+||donkey.to^
 ||download.duafile.com^
 ||downloads-anymovies.co^
 ||downsub.com^
@@ -863,6 +866,7 @@
 ||nfb.ca^
 ||nfl-replays.com^
 ||nfl-video.com^
+||nflixtv.cc^
 ||nfsa.gov.au^
 ||ngataonga.org.nz^
 ||nibl.co.uk^
