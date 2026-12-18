@@ -2,8 +2,8 @@
 # Description: E-books, textbooks, comics, manga, light novels, and magazines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 928
-# Updated: 2026-12-18 03:41:20 UTC
+# Total Rules: 929
+# Updated: 2026-12-18 10:15:51 UTC
 
 006947976.xyz
 028426552.xyz
@@ -576,6 +576,7 @@ novelfire.net
 novelfull.com
 novelgo.id
 novelphoenix.com
+novelraven.com
 novels.pl
 novelupdates.com
 novelyra.com

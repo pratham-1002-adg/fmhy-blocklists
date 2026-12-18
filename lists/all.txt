@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7097
-! Updated: 2026-12-18 03:41:20 UTC
+! Total Rules: 7101
+! Updated: 2026-12-18 10:15:51 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -3174,6 +3174,7 @@
 ||kinokong.es^
 ||kinokong.li^
 ||kinomix.web.app^
+||kinora.lol^
 ||kinos.to^
 ||kinostrain.com^
 ||kinoturk.net^
@@ -4231,6 +4232,7 @@
 ||novelist.app^
 ||novelmania.com.br^
 ||novelphoenix.com^
+||novelraven.com^
 ||novels.pl^
 ||novels108.com^
 ||novelupdates.com^
@@ -5688,6 +5690,7 @@
 ||space.coze.cn^
 ||space.olamovies.dad^
 ||spacedom.live^
+||spacedom.vip^
 ||spaghetti-western.net^
 ||spaider.net^
 ||sparkchess.com^
@@ -6149,6 +6152,7 @@
 ||thoriumreader.com^
 ||thoughtco.com^
 ||threads.com^
+||threejs.cc^
 ||threelettersgame.com^
 ||thugtv.cc^
 ||thugtv.online^

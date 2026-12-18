@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1540
-! Updated: 2026-12-18 03:41:20 UTC
+! Total Rules: 1542
+! Updated: 2026-12-18 10:15:51 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -683,6 +683,7 @@
 ||kids-in-mind.com^
 ||kimoitv.com^
 ||kinohd.app^
+||kinora.lol^
 ||kissasian.com.gr^
 ||kissasian.video^
 ||kissbae.com^
@@ -1142,6 +1143,7 @@
 ||sozo.azamov.me^
 ||space.olamovies.dad^
 ||spacedom.live^
+||spacedom.vip^
 ||spaghetti-western.net^
 ||spelunkr.tv^
 ||sport-video.org.ua^

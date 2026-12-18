@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1119
-# Updated: 2026-12-18 03:41:20 UTC
+# Total Rules: 1120
+# Updated: 2026-12-18 10:15:51 UTC
 
 0x00-8191.com
 18xx.games
@@ -996,6 +996,7 @@ theromdepot.com
 thewikigame.com
 thewordsearch.com
 thinkygames.com
+threejs.cc
 threelettersgame.com
 tic80.com
 tiledwords.com
