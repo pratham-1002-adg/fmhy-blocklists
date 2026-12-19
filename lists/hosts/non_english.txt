@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 1700
-# Updated: 2026-12-19 15:59:11 UTC
+# Updated: 2026-12-19 19:38:28 UTC
 
 17db.pw
 1flex.org
