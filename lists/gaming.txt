@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 1120
-! Updated: 2026-12-18 20:41:48 UTC
+! Updated: 2026-12-19 00:03:02 UTC
 
 ||0x00-8191.com^
 ||18xx.games^
