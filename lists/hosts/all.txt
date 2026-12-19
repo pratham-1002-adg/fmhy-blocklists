@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7102
-# Updated: 2026-12-19 11:23:54 UTC
+# Total Rules: 7105
+# Updated: 2026-12-19 15:59:11 UTC
 
 006947976.xyz
 028426552.xyz
@@ -2609,6 +2609,7 @@ gptrtv.site
 gptsubtitler.com
 graebor.itch.io
 grafikart.fr
+grand.spacedom.vip
 granpirata.com
 granthagara.com
 grantorrent.wtf
@@ -2979,6 +2980,7 @@ iskin.tooliphone.net
 isl.danfishgold.com
 islamicarchives.org
 isleward.com
+isliberty.org
 iso-city.com
 iso-coaster.com
 israeltv.online
@@ -3476,6 +3478,7 @@ lnori.com
 lo4d.com
 loa2k.neocities.org
 loadingartist.com
+loadix.cc
 loadix.fun
 loadspot.vercel.app
 lobechat.com

@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1698
-# Updated: 2026-12-19 11:23:54 UTC
+# Total Rules: 1700
+# Updated: 2026-12-19 15:59:11 UTC
 
 17db.pw
 1flex.org
@@ -913,6 +913,7 @@ livestream.ad
 livetv.sx
 livrosnarrados.blogspot.com
 llaroza.monster
+loadix.cc
 loadix.fun
 lofter.com
 loigiaihay.com
@@ -1580,6 +1581,7 @@ vestroiakr.blogspot.com
 vezihd.ro
 veziseriale.org
 viddla.fi
+videa.hu
 videotuts.ru
 vidhub.me
 vidhub2.top

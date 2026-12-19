@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1542
-# Updated: 2026-12-19 11:23:54 UTC
+# Total Rules: 1544
+# Updated: 2026-12-19 15:59:11 UTC
 
 0xdb.org
 111flix.net
@@ -582,6 +582,7 @@ gotaku.ch
 gotaku.li
 gotaku.to
 gptsubtitler.com
+grand.spacedom.vip
 graph.org
 greasyfork.org
 greyboxtv.duckdns.org
@@ -653,6 +654,7 @@ iptv.community
 iptv.surf
 iptv.watchott.org
 iptvplayer.stream
+isliberty.org
 itasha.live
 iwm.org.uk
 japanesetorrents.wordpress.com
