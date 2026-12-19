@@ -2,8 +2,8 @@
 # Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 303
-# Updated: 2026-12-19 05:33:15 UTC
+# Total Rules: 304
+# Updated: 2026-12-19 11:23:54 UTC
 
 acapella-extractor.com
 addons.mozilla.org
@@ -138,6 +138,7 @@ hyper.space
 iask.ai
 imagefree.net
 imagepromptguru.net
+indus.sarvam.ai
 intelligence.ai
 invoke.ai
 iopaint.com

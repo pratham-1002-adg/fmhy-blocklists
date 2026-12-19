@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7101
-# Updated: 2026-12-19 05:33:15 UTC
+# Total Rules: 7102
+# Updated: 2026-12-19 11:23:54 UTC
 
 006947976.xyz
 028426552.xyz
@@ -2912,6 +2912,7 @@ indexsubtitle.cc
 indiancine.ma
 indiansignlanguage.org
 indie.fun
+indus.sarvam.ai
 infinibrowser.wiki
 infinitewordles.org
 infinityanime.net
