@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7105
-! Updated: 2026-12-21 06:45:56 UTC
+! Total Rules: 7113
+! Updated: 2026-12-21 16:31:58 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -192,6 +192,7 @@
 ||adultswim.com^
 ||adventuregamestudio.co.uk^
 ||aegisub.org^
+||aerimusic.app^
 ||aether.cx^
 ||aether.ist^
 ||aether.st^
@@ -1527,6 +1528,7 @@
 ||dats.site^
 ||david-peter.de^
 ||davx5.com^
+||db.axekin.com^
 ||dbkpop.com^
 ||dbpedia.org^
 ||dc.railgun.works^
@@ -1863,6 +1865,7 @@
 ||echomusicdocs.vercel.app^
 ||echowalk.com^
 ||eclipseemu.me^
+||eclipsemods.com^
 ||eclipsemusic.app^
 ||ecosia.org^
 ||ecoutezvosoreilles.be^
@@ -2241,6 +2244,7 @@
 ||flowoss.com^
 ||flowtunes.app^
 ||flowx.io^
+||fluxer.axekin.com^
 ||fluxer.gg^
 ||fluxer.opentubex.org^
 ||fluxradios.com^
@@ -2996,6 +3000,7 @@
 ||itorrents.net^
 ||itorrents.org^
 ||itsbetterwithai.com^
+||itslevii.dev^
 ||iudesk.com^
 ||ivanime.com^
 ||ivy.rest^
@@ -3854,6 +3859,7 @@
 ||mlblive.net^
 ||mlcboard.com^
 ||mlsbd.co^
+||mmafull.com^
 ||mmareplayall.com^
 ||mmdeploy.readthedocs.io^
 ||mmnt.net^
@@ -5784,6 +5790,7 @@
 ||stats.fm^
 ||statt-land-song.ch^
 ||status.animaxanime.dpdns.org^
+||status.axekin.com^
 ||status.banime.top^
 ||status.lucida.to^
 ||status.miruro.com^
@@ -6702,6 +6709,7 @@
 ||warflix.im^
 ||wasm.in^
 ||wasm.rip^
+||wasmarcade.com^
 ||watabou.itch.io^
 ||watch-tvseries.net^
 ||watch-wrestling.eu^

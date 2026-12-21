@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1544
-! Updated: 2026-12-21 06:45:56 UTC
+! Total Rules: 1545
+! Updated: 2026-12-21 16:31:58 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -793,6 +793,7 @@
 ||mkvbase.site^
 ||mkvdrama.net^
 ||mlblive.net^
+||mmafull.com^
 ||mmareplayall.com^
 ||moanatv.lfmx.app^
 ||moanatv.live^

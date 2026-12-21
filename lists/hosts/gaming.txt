@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1120
-# Updated: 2026-12-21 06:45:56 UTC
+# Total Rules: 1124
+# Updated: 2026-12-21 16:31:58 UTC
 
 0x00-8191.com
 18xx.games
@@ -189,6 +189,7 @@ dancemusic.wtf
 database.lichess.org
 dats.site
 david-peter.de
+db.axekin.com
 dc.railgun.works
 deadshot.io
 deathbyai.gg
@@ -301,6 +302,7 @@ flickle.app
 flickle.co
 flightgear.org
 flightguesser.com
+fluxer.axekin.com
 fluxer.gg
 flyordie.com
 foddy.net
@@ -941,6 +943,7 @@ srb2.org
 ssega.com
 starshine-legacy.starstable.com
 statt-land-song.ch
+status.axekin.com
 steamgg.net
 steamora.net
 steamrip.com
@@ -1052,6 +1055,7 @@ vselect.neocities.org
 war.app
 warclicks.com
 wasm.rip
+wasmarcade.com
 watabou.itch.io
 web-adventures.org
 web.libretro.com
