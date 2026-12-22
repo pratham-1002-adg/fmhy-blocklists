@@ -2,8 +2,8 @@
 # Description: E-books, textbooks, comics, manga, light novels, and magazines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 929
-# Updated: 2026-12-22 11:55:26 UTC
+# Total Rules: 930
+# Updated: 2026-12-22 18:39:18 UTC
 
 006947976.xyz
 028426552.xyz
@@ -743,6 +743,7 @@ scanlate.io
 scanlibs.com
 scans.gg
 sci-hub.ru
+sci-net.xyz
 scialert.net
 sciarium.com
 science.gov

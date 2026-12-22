@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1700
-# Updated: 2026-12-22 11:55:26 UTC
+# Total Rules: 1701
+# Updated: 2026-12-22 18:39:18 UTC
 
 17db.pw
 1flex.org
@@ -390,6 +390,7 @@ ctext.org
 cultura.uol.com.br
 culturaacademica.com.br
 cursoemvideo.com
+cuutruyen.net
 cxradio.com.br
 cxtv.com.br
 cyberleninka.ru

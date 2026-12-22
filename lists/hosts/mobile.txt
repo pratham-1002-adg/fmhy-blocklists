@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 572
-# Updated: 2026-12-22 11:55:26 UTC
+# Total Rules: 573
+# Updated: 2026-12-22 18:39:18 UTC
 
 4pda.to
 5play.org
@@ -444,6 +444,7 @@ readera.org
 readwise.io
 redd.it
 reederapp.com
+reeflix.st
 rejail.ru
 repo.omix4.one
 reports.exodus-privacy.eu.org
