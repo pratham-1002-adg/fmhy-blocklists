@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1545
-# Updated: 2026-12-22 04:01:51 UTC
+# Total Rules: 1552
+# Updated: 2026-12-22 11:55:26 UTC
 
 0xdb.org
 111flix.net
@@ -473,6 +473,7 @@ fctv33.lat
 fctv33go.beauty
 fctv33go.hair
 fctv33go.quest
+fctv33go.rest
 fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
@@ -536,6 +537,7 @@ footreplays.com
 foundfootagecritic.com
 fprime.at
 framemovie.online
+framextv.app
 framextv.cc
 framextv.fun
 framextv.tech
@@ -605,6 +607,7 @@ hdmovieshub.fyi
 hdmoviez.name
 hdplay4u.tv
 hdtoday.com.tr
+heartive.watch
 hexa.su
 hi10anime.com
 hianime.ad
@@ -668,6 +671,7 @@ justindex.cc
 justsubtitles.com
 justwatch.com
 k-drama.in
+kaa.al
 kaa.lt
 kaitotv.com
 kaitovault.com
@@ -751,6 +755,7 @@ luffytv.live
 luffytv.online
 lumotv.co.uk
 luna-stream.me
+lunarx.cz
 lunarx.to
 m-zone.cc
 m-zone.org
@@ -833,6 +838,7 @@ moviezmad.co
 movingimage.nls.uk
 movish.to
 movy.fyi
+movy.sc
 movy.sx
 mrqe.com
 msearch.vercel.app
@@ -871,6 +877,7 @@ nfb.ca
 nfl-replays.com
 nfl-video.com
 nflixtv.cc
+nflixtv.eu
 nfsa.gov.au
 ngataonga.org.nz
 nibl.co.uk

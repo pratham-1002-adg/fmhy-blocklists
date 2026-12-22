@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 1124
-# Updated: 2026-12-22 04:01:51 UTC
+# Updated: 2026-12-22 11:55:26 UTC
 
 0x00-8191.com
 18xx.games

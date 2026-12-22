@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7113
-# Updated: 2026-12-22 04:01:51 UTC
+# Total Rules: 7120
+# Updated: 2026-12-22 11:55:26 UTC
 
 006947976.xyz
 028426552.xyz
@@ -2091,6 +2091,7 @@ fctv33.lat
 fctv33go.beauty
 fctv33go.hair
 fctv33go.quest
+fctv33go.rest
 fctv33go.skin
 fctv33hd.bar
 fctv33hd.co
@@ -2310,6 +2311,7 @@ fprime.at
 fr.downmagaz.net
 framed.wtf
 framemovie.online
+framextv.app
 framextv.cc
 framextv.fun
 framextv.tech
@@ -2731,6 +2733,7 @@ hdmozi.hu
 hdplay4u.tv
 hdtoday.com.tr
 hearhear.fm
+heartive.watch
 heavenmanga.com
 heavymetalrarities.com
 hellogithub.com
@@ -3092,6 +3095,7 @@ justuseapp.com
 justwatch.com
 jyotirjagat.wordpress.com
 k-drama.in
+kaa.al
 kaa.lt
 kagakueizo.org
 kagane.org
@@ -3562,6 +3566,7 @@ lumo.proton.me
 lumotv.co.uk
 luna-stream.me
 lunar-tear.com
+lunarx.cz
 lunarx.to
 lupiteam.net
 luso-poemas.net
@@ -3960,6 +3965,7 @@ movish.to
 movix.chat
 movix.online
 movy.fyi
+movy.sc
 movy.sx
 mp3db.pro
 mp3indirdur.com.tr
@@ -4170,6 +4176,7 @@ nfb.ca
 nfl-replays.com
 nfl-video.com
 nflixtv.cc
+nflixtv.eu
 nfodb.net.ru
 nfsa.gov.au
 ng-tech.icu
