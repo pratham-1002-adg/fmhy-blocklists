@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7122
-! Updated: 2026-12-23 04:31:24 UTC
+! Total Rules: 7126
+! Updated: 2026-12-23 11:57:35 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -484,6 +484,7 @@
 ||aniplus.co^
 ||anipm.pk^
 ||anipm.tv^
+||aniraku.runs-on.dev^
 ||aniraku.tech^
 ||anirena.com^
 ||anisearch.com^
@@ -838,6 +839,7 @@
 ||beat-battle.net^
 ||beatboss-web.thevolecitor.qzz.io^
 ||beatboss.thevolecitor.qzz.io^
+||beatgrove.online^
 ||beatmachine.branchpanic.me^
 ||beatsync.gg^
 ||bechdeltest.com^
@@ -3206,6 +3208,7 @@
 ||kissbae.com^
 ||kisskh.club^
 ||kisskh.dk^
+||kisskh.do^
 ||kisskh.fr^
 ||kisskh.id^
 ||kisskh.is^
@@ -5866,6 +5869,7 @@
 ||streamingunity.win^
 ||streamkiste.bid^
 ||streamkiste.taxi^
+||streamlyfun.nl^
 ||streamo.pro^
 ||streamo.st^
 ||streamsports99.is^

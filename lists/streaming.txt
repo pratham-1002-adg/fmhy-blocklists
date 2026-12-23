@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1553
-! Updated: 2026-12-23 04:31:23 UTC
+! Total Rules: 1556
+! Updated: 2026-12-23 11:57:35 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -159,6 +159,7 @@
 ||anineko.to^
 ||anipm.pk^
 ||anipm.tv^
+||aniraku.runs-on.dev^
 ||aniraku.tech^
 ||anirena.com^
 ||anisearch.com^
@@ -696,6 +697,7 @@
 ||kissbae.com^
 ||kisskh.club^
 ||kisskh.dk^
+||kisskh.do^
 ||kisskh.fr^
 ||kisskh.id^
 ||kisskh.is^
@@ -1209,6 +1211,7 @@
 ||streamingunity.dog^
 ||streamingunity.fun^
 ||streamingunity.vip^
+||streamlyfun.nl^
 ||streamo.pro^
 ||streamo.st^
 ||streamsports99.is^
