@@ -2,8 +2,8 @@
 ! Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 304
-! Updated: 2026-12-24 04:38:23 UTC
+! Total Rules: 305
+! Updated: 2026-12-24 12:04:23 UTC
 
 ||acapella-extractor.com^
 ||addons.mozilla.org^
@@ -190,6 +190,7 @@
 ||makeayo.com^
 ||matharena.ai^
 ||mazmazika.com^
+||melo.tngl.sh^
 ||meta.ai^
 ||ml-resources.vercel.app^
 ||mmdeploy.readthedocs.io^

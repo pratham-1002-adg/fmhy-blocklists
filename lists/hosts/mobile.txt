@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 574
-# Updated: 2026-12-24 04:38:23 UTC
+# Total Rules: 575
+# Updated: 2026-12-24 12:04:23 UTC
 
 4pda.to
 5play.org
@@ -275,6 +275,7 @@ ip-webcam.appspot.com
 ipa-apps.me
 ipa.cypwn.xyz
 ipalibrary.me
+ipatool.dev
 iphoneosobscura.litten.ca
 ipsw.me
 ireaderorg.netlify.app

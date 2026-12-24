@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1556
-! Updated: 2026-12-24 04:38:23 UTC
+! Total Rules: 1560
+! Updated: 2026-12-24 12:04:23 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -22,6 +22,7 @@
 ||1shows.org^
 ||1tube.org^
 ||1vegamovies.baby^
+||1vegamovies.fit^
 ||1waves.gd^
 ||2dhive.com^
 ||2ecbbd610840-trakt.baby-beamup.club^
@@ -38,6 +39,7 @@
 ||7movies.fyi^
 ||7movies.in^
 ||7movies.info^
+||7movies.la^
 ||7movies.mn^
 ||7movies.pro^
 ||7movies.ws^
@@ -430,6 +432,7 @@
 ||duafile.net^
 ||dubmorrow.com^
 ||dulo.cx^
+||dulo.foo^
 ||dulo.mov^
 ||dvdeez.top^
 ||dvdsreleasedates.com^
@@ -607,6 +610,7 @@
 ||hdhub4u.fr^
 ||hdmovieshub.fyi^
 ||hdmoviez.name^
+||hdplay4u.net^
 ||hdplay4u.tv^
 ||hdtoday.com.tr^
 ||heartive.watch^

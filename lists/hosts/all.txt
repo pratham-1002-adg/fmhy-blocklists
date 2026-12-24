@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7126
-# Updated: 2026-12-24 04:38:23 UTC
+# Total Rules: 7140
+# Updated: 2026-12-24 12:04:24 UTC
 
 006947976.xyz
 028426552.xyz
@@ -56,6 +56,7 @@
 1trance.org
 1tube.org
 1vegamovies.baby
+1vegamovies.fit
 1waves.gd
 1xanimes.com
 2012books.lardbucket.org
@@ -106,6 +107,7 @@
 7movies.fyi
 7movies.in
 7movies.info
+7movies.la
 7movies.mn
 7movies.pro
 7movies.ws
@@ -1539,6 +1541,7 @@ dctp.tv
 ddgroupclub.win
 ddizi.im
 ddizi.vip
+ddizibox.live
 ddl-warez.cc
 ddlbase.com
 ddlbase.net
@@ -1814,6 +1817,7 @@ dublab.com
 dubmorrow.com
 dubolt.com
 dulo.cx
+dulo.foo
 dulo.mov
 dulourd.boo
 dumanwu.com
@@ -1941,6 +1945,7 @@ en.boardgamearena.com
 en.booksee.org
 en.kinorium.com
 en.kiosko.net
+en.magazedia.com
 en.metal-tracker.com
 en.namu.wiki
 en.uptodown.com
@@ -2144,6 +2149,7 @@ filmi7.net
 filmifen.com
 filmix.gg
 filmix.my
+filmizip.com
 filmmuseum.at
 filmmusicsite.com
 filmo.domains
@@ -2733,6 +2739,7 @@ hdmixtapes.org
 hdmovieshub.fyi
 hdmoviez.name
 hdmozi.hu
+hdplay4u.net
 hdplay4u.tv
 hdtoday.com.tr
 hearhear.fm
@@ -2966,6 +2973,7 @@ ip.ontivi.net
 ipa-apps.me
 ipa.cypwn.xyz
 ipalibrary.me
+ipatool.dev
 ipersphera.com
 iphoneosobscura.litten.ca
 ipsw.me
@@ -3762,6 +3770,7 @@ meguanime.com
 meiji.filmarchives.jp
 meionovels.com
 meiro.elianiva.com
+melo.tngl.sh
 melondy.com
 memorizeearth.com
 memuplay.com
@@ -3973,9 +3982,11 @@ movy.sc
 movy.sx
 mp3db.pro
 mp3indirdur.com.tr
+mp3s.uk
 mp3semti.com
 mp3tag.de
 mp4directs.com
+mp4s.uk
 mpvex.vercel.app
 mrkaj.me
 mrkni.tv
@@ -4002,6 +4013,7 @@ mugenguild.com
 mult-fan.tv
 multi.golf
 multi.tonkacine.watch
+multimovies.help
 multimovies.wtf
 multinime.site
 multishows.top
@@ -4025,6 +4037,7 @@ music-republic-world-traditional.blogspot.com
 music.163.com
 music.ak1ra.de5.net
 music.com.bd
+music.hhrcloud.me
 music.ishkur.com
 musical-artifacts.com
 musicbrainz.org
@@ -4469,6 +4482,7 @@ openvibe.social
 openwebtorrent.com
 openwebui.com
 openwhyd.org
+operaonvideo.ch
 operaonvideo.com
 operavision.eu
 opslagify.app

@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1701
-! Updated: 2026-12-24 04:38:23 UTC
+! Total Rules: 1705
+! Updated: 2026-12-24 12:04:23 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -22,6 +22,7 @@
 ||1tamilyogi.ro^
 ||1tube.org^
 ||1vegamovies.baby^
+||1vegamovies.fit^
 ||1waves.gd^
 ||1xanimes.com^
 ||21dzk.l.u-tokyo.ac.jp^
@@ -406,6 +407,7 @@
 ||ddgroupclub.win^
 ||ddizi.im^
 ||ddizi.vip^
+||ddizibox.live^
 ||ddl-warez.cc^
 ||ddt.hastateam.com^
 ||de.downmagaz.net^
@@ -589,6 +591,7 @@
 ||filmifen.com^
 ||filmix.gg^
 ||filmix.my^
+||filmizip.com^
 ||filmo.domains^
 ||filmo.platfo.es^
 ||filmo.to^
@@ -1036,6 +1039,7 @@
 ||muaddib-sci-fi.blogspot.com^
 ||muathongminh.vn^
 ||mult-fan.tv^
+||multimovies.help^
 ||multimovies.wtf^
 ||mundodonghua.com^
 ||mundoeducacao.uol.com.br^
