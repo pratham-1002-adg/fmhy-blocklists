@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1560
-# Updated: 2026-12-25 11:42:17 UTC
+# Total Rules: 1564
+# Updated: 2026-12-25 18:13:50 UTC
 
 0xdb.org
 111flix.net
@@ -131,6 +131,7 @@ animecountdown.com
 animedex.fun
 animefillerguide.com
 animefillerlist.com
+animeheaven.me
 animekarmalist.com
 animekhor.org
 animelok.live
@@ -845,6 +846,7 @@ moviezmad.co
 movingimage.nls.uk
 movish.to
 movy.fyi
+movy.pw
 movy.sc
 movy.sx
 mrqe.com
@@ -914,6 +916,7 @@ npmjs.com
 ntv.cx
 ntv.st
 ntvs.cx
+ntvstream.top
 ntvx.link
 nukkard.com
 numb3rs.stream
@@ -1528,6 +1531,7 @@ www4.fusionmovies.to
 xdaforums.com
 xdmovies.com
 xtreme-wrestling-downloads.com
+xyzstreams.space
 xyzstreams.st
 yenime.net
 yeshd.net

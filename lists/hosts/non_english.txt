@@ -2,8 +2,8 @@
 # Description: Non-English and regional piracy, streaming, and media portals.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1705
-# Updated: 2026-12-25 11:42:17 UTC
+# Total Rules: 1707
+# Updated: 2026-12-25 18:13:50 UTC
 
 17db.pw
 1flex.org
@@ -397,6 +397,7 @@ cxtv.com.br
 cyberleninka.ru
 d10.downloadhub.food
 d3.downloadhub.tw
+dadfoz.com
 daemonanime.net
 danet.vn
 darklight.to
@@ -1504,6 +1505,7 @@ tramphim4.org
 tramphim5.org
 tranimeizle.co
 tranimeizle.io
+trayn.fr
 trdizin.gov.tr
 trmanga.com
 tropabrscans.blogspot.com

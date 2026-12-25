@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7140
-! Updated: 2026-12-25 11:42:17 UTC
+! Total Rules: 7150
+! Updated: 2026-12-25 18:13:50 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -415,6 +415,7 @@
 ||animefire.one^
 ||animefire.plus^
 ||animego.me^
+||animeheaven.me^
 ||animeil-tv.com^
 ||animejara.com^
 ||animejoker.com^
@@ -1499,6 +1500,7 @@
 ||daddylive.li^
 ||daddylive.mov^
 ||daddylive.pk^
+||dadfoz.com^
 ||daemonanime.net^
 ||daftpunk.cafe^
 ||daily.bandcamp.com^
@@ -2190,6 +2192,7 @@
 ||fizzpoker.com^
 ||flac.music.hi.cn^
 ||flacattack.net^
+||flacdownloader.com^
 ||flacmusic.info^
 ||flasharch.com^
 ||flashbynight.com^
@@ -2542,6 +2545,7 @@
 ||gingadaddy.com^
 ||git.chefkiss.dev^
 ||git.do.srb2.org^
+||git.eclipsemods.com^
 ||git.launchpad.net^
 ||git.magicbean.dev^
 ||git.private.coffee^
@@ -3978,6 +3982,7 @@
 ||movix.chat^
 ||movix.online^
 ||movy.fyi^
+||movy.pw^
 ||movy.sc^
 ||movy.sx^
 ||mp3db.pro^
@@ -4039,6 +4044,7 @@
 ||music.com.bd^
 ||music.hhrcloud.me^
 ||music.ishkur.com^
+||music.zhaarey.cn^
 ||musical-artifacts.com^
 ||musicbrainz.org^
 ||musicbutler.io^
@@ -4297,6 +4303,7 @@
 ||ntv.cx^
 ||ntv.st^
 ||ntvs.cx^
+||ntvstream.top^
 ||ntvx.link^
 ||nu-metal-preservation.com^
 ||nuclear-holocaust.blogspot.com^
@@ -6349,10 +6356,12 @@
 ||transmissionbt.com^
 ||transportr.app^
 ||travelfilmarchive.com^
+||trayn.fr^
 ||trdizin.gov.tr^
 ||treasure-maps.com^
 ||treblo.com^
 ||tree.fm^
+||trex-arms.com^
 ||tria.ge^
 ||triahgames.com^
 ||tribalmixes.com^
@@ -7023,6 +7032,7 @@
 ||xtrance.info^
 ||xtreme-wrestling-downloads.com^
 ||xwords-generator.de^
+||xyzstreams.space^
 ||xyzstreams.st^
 ||y8.com^
 ||yabancidizi.news^

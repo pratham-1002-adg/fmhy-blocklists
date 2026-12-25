@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 575
-# Updated: 2026-12-25 11:42:17 UTC
+# Total Rules: 576
+# Updated: 2026-12-25 18:13:50 UTC
 
 4pda.to
 5play.org
@@ -232,6 +232,7 @@ getutm.app
 getzbra.com
 ghisler.com
 git.chefkiss.dev
+git.eclipsemods.com
 git.rebelonion.dev
 git.reseam.app
 git.seextended.org

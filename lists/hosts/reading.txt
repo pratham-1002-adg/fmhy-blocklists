@@ -2,8 +2,8 @@
 # Description: E-books, textbooks, comics, manga, light novels, and magazines.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 931
-# Updated: 2026-12-25 11:42:17 UTC
+# Total Rules: 932
+# Updated: 2026-12-25 18:13:50 UTC
 
 006947976.xyz
 028426552.xyz
@@ -848,6 +848,7 @@ toonily.com
 toonkotsu.com
 topostext.org
 translator.bookfere.com
+trex-arms.com
 trl.org
 txt.dc09.xyz
 uchronia.net
