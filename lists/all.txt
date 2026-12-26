@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7150
-! Updated: 2026-12-26 10:27:28 UTC
+! Total Rules: 7167
+! Updated: 2026-12-26 16:35:08 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -85,6 +85,7 @@
 ||473999.net^
 ||4chanmusic.miraheze.org^
 ||4khdhub.link^
+||4khdhub.lol^
 ||4khdhub.one^
 ||4kw.in^
 ||4movie.in^
@@ -568,6 +569,7 @@
 ||apksum.com^
 ||apktoy.com^
 ||apkvision.org^
+||apollo.rokas.dev^
 ||apolloreborn.app^
 ||app-lgwebos.pluto.tv^
 ||app-mockup.com^
@@ -920,6 +922,7 @@
 ||binged.net^
 ||bingeflix.tv^
 ||bingey.cfd^
+||bingr.ac^
 ||bingr.one^
 ||bingr.st^
 ||binsearch.info^
@@ -2099,6 +2102,7 @@
 ||fcpic.nesbbs.com^
 ||fctv33.lat^
 ||fctv33go.beauty^
+||fctv33go.casa^
 ||fctv33go.hair^
 ||fctv33go.quest^
 ||fctv33go.rest^
@@ -2692,6 +2696,7 @@
 ||hacker-recommended-books.vercel.app^
 ||hackerbooks.org^
 ||hackerwars.io^
+||hackstore.is^
 ||hackstore.to^
 ||hackstore2.com^
 ||hacktorrent.cc^
@@ -2782,6 +2787,7 @@
 ||hianime.help^
 ||hianimes.ru^
 ||hiddenbible.com^
+||hidescore.com^
 ||highdefdigest.com^
 ||higherlowergame.com^
 ||highlightsapp.net^
@@ -2916,6 +2922,7 @@
 ||imcdb.org^
 ||imdb.com^
 ||imfdb.org^
+||img.clawhud.com^
 ||imissmycafe.com^
 ||imisstheoffice.eu^
 ||imovies.st^
@@ -3454,6 +3461,7 @@
 ||listenbrainz.org^
 ||listennotes.com^
 ||listy.is^
+||lite.anipm.pk^
 ||lite.koboldai.net^
 ||liteapks.com^
 ||litera-reader.com^
@@ -3500,6 +3508,7 @@
 ||lmstudio.ai^
 ||lnmtl.com^
 ||lnori.com^
+||lnreader.app^
 ||lo4d.com^
 ||loa2k.neocities.org^
 ||loadingartist.com^
@@ -3781,6 +3790,7 @@
 ||mendeley.com^
 ||meowly.qzz.io^
 ||meowtv.ru^
+||mercuryrepo.dev^
 ||merlinwz.com^
 ||merriam-webster.com^
 ||mes-aides.1jeune1solution.beta.gouv.fr^
@@ -4039,6 +4049,7 @@
 ||music-atlas.app^
 ||music-map.com^
 ||music-republic-world-traditional.blogspot.com^
+||music.1412520.xyz^
 ||music.163.com^
 ||music.ak1ra.de5.net^
 ||music.com.bd^
@@ -4414,6 +4425,7 @@
 ||onhockey.tv^
 ||onionbrowser.com^
 ||onionplay.ae^
+||onionplay.media^
 ||onionplay.st^
 ||onisaga.com^
 ||online-fix.me^
@@ -4692,6 +4704,7 @@
 ||pixwlk.itch.io^
 ||pkgps4.click^
 ||pkmn-infinite-heardle.glitch.me^
+||plainapp.app^
 ||plancompare.in^
 ||planedrift.app^
 ||planete-bd.org^
@@ -4823,6 +4836,8 @@
 ||polkadotgame.com^
 ||polyreplay.com^
 ||polytrackcodes.com^
+||pomfy.my^
+||pomfy.stream^
 ||pomme.us^
 ||ponderclub.co^
 ||poolsuite.net^
@@ -6218,6 +6233,7 @@
 ||tiledwords.com^
 ||tim-streams.com^
 ||timeguessr.com^
+||timesoccer.tv^
 ||timesoccertv.com^
 ||timeto.me^
 ||timetreeapp.com^
@@ -6372,6 +6388,7 @@
 ||tripstitch.app^
 ||tritik.com^
 ||triviaduel.com^
+||trk.st^
 ||trl.org^
 ||trmanga.com^
 ||tropabrscans.blogspot.com^

@@ -2,8 +2,8 @@
 ! Description: Public & private torrent trackers, indexers, and P2P search engines.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 107
-! Updated: 2026-12-26 10:27:28 UTC
+! Total Rules: 108
+! Updated: 2026-12-26 16:35:07 UTC
 
 ||0mag.net^
 ||1337x-status.org^
@@ -102,6 +102,7 @@
 ||trackersignup.org^
 ||trackerslist.com^
 ||transmissionbt.com^
+||trk.st^
 ||trovesearch.org^
 ||uindex.org^
 ||uztracker.me^

@@ -2,8 +2,8 @@
 ! Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 576
-! Updated: 2026-12-26 10:27:28 UTC
+! Total Rules: 579
+! Updated: 2026-12-26 16:35:08 UTC
 
 ||4pda.to^
 ||5play.org^
@@ -325,6 +325,7 @@
 ||listy.is^
 ||liteapks.com^
 ||llamalab.com^
+||lnreader.app^
 ||locklauncher.com^
 ||lofi-clouds.com^
 ||loklok.com^
@@ -336,6 +337,7 @@
 ||matrix.to^
 ||meditofoundation.org^
 ||memuplay.com^
+||mercuryrepo.dev^
 ||metactrl.com^
 ||metrolist.cc^
 ||metrolist.meowery.eu^
@@ -423,6 +425,7 @@
 ||pingme.lmno.pk^
 ||pipepipe.dev^
 ||pixomatic.us^
+||plainapp.app^
 ||platinmods.com^
 ||playbridge.app^
 ||playtorrio.xyz^

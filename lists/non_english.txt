@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1707
-! Updated: 2026-12-26 10:27:28 UTC
+! Total Rules: 1710
+! Updated: 2026-12-26 16:35:07 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -705,6 +705,7 @@
 ||gyncursos.com.br^
 ||gyo.tc^
 ||hack-games.com^
+||hackstore.is^
 ||hackstore.to^
 ||hackstore2.com^
 ||hacktorrent.cc^
@@ -1183,6 +1184,8 @@
 ||poipiku.com^
 ||poland.gg^
 ||polish-abandonware.pl^
+||pomfy.my^
+||pomfy.stream^
 ||portal.uniasselvi.com.br^
 ||powanjuan.cc^
 ||prehraj.to^

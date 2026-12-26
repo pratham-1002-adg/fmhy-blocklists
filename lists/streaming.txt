@@ -2,8 +2,8 @@
 ! Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1564
-! Updated: 2026-12-26 10:27:28 UTC
+! Total Rules: 1571
+! Updated: 2026-12-26 16:35:07 UTC
 
 ||0xdb.org^
 ||111flix.net^
@@ -30,6 +30,7 @@
 ||35mm.online^
 ||3eyedraven.watch^
 ||4khdhub.link^
+||4khdhub.lol^
 ||4khdhub.one^
 ||4movie.in^
 ||67movies.st^
@@ -269,6 +270,7 @@
 ||binged.net^
 ||bingeflix.tv^
 ||bingey.cfd^
+||bingr.ac^
 ||bingr.one^
 ||bingr.st^
 ||bintv.app^
@@ -476,6 +478,7 @@
 ||fcast.org^
 ||fctv33.lat^
 ||fctv33go.beauty^
+||fctv33go.casa^
 ||fctv33go.hair^
 ||fctv33go.quest^
 ||fctv33go.rest^
@@ -620,6 +623,7 @@
 ||hianime.ad^
 ||hianime.help^
 ||hianimes.ru^
+||hidescore.com^
 ||highdefdigest.com^
 ||hinatatv.site^
 ||hindmoviez.cafe^
@@ -745,6 +749,7 @@
 ||limetorrents.fun^
 ||linktr.ee^
 ||listal.com^
+||lite.anipm.pk^
 ||livechart.me^
 ||livelive24.com^
 ||livelive24.st^
@@ -946,6 +951,7 @@
 ||ondemandchina.com^
 ||onhockey.tv^
 ||onionplay.ae^
+||onionplay.media^
 ||onionplay.st^
 ||onoflix.com^
 ||onoflix.live^
@@ -1322,6 +1328,7 @@
 ||thugtv.st^
 ||tiii.me^
 ||tim-streams.com^
+||timesoccer.tv^
 ||timesoccertv.com^
 ||timst.cfd^
 ||timst.top^
