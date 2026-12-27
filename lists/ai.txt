@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 306
-! Updated: 2026-12-27 13:47:22 UTC
+! Updated: 2026-12-27 18:41:17 UTC
 
 ||acapella-extractor.com^
 ||addons.mozilla.org^

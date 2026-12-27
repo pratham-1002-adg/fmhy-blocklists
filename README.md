@@ -65,4 +65,4 @@ Automated, high-frequency AdGuard / DNS / uBlock / personalDNSfilter blocklists 
 5. Click **Save**.
 
 ---
-*Last automated sync: `2026-12-27 13:47:22 UTC`*
+*Last automated sync: `2026-12-27 18:41:17 UTC`*
