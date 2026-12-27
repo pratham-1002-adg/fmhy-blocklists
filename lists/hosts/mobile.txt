@@ -2,8 +2,8 @@
 # Description: Modded Android APKs, sideloading stores, iOS IPA repositories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 579
-# Updated: 2026-12-27 18:41:17 UTC
+# Total Rules: 580
+# Updated: 2026-12-27 22:45:11 UTC
 
 4pda.to
 5play.org
@@ -247,6 +247,7 @@ graysky.app
 greasyfork.org
 guardianproject.info
 harmonoid.com
+havoc.app
 hayase.watch
 help.shiopa.com
 help.transitapp.com

@@ -2,8 +2,8 @@
 # Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 306
-# Updated: 2026-12-27 18:41:17 UTC
+# Total Rules: 307
+# Updated: 2026-12-27 22:45:10 UTC
 
 acapella-extractor.com
 addons.mozilla.org
@@ -300,6 +300,7 @@ vanillavoice.com
 verba.ink
 vheer.com
 vibes.ai
+vo.uy
 vocali.se
 vocalremover.org
 voice-models.com

@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1571
-# Updated: 2026-12-27 18:41:17 UTC
+# Total Rules: 1579
+# Updated: 2026-12-27 22:45:10 UTC
 
 0xdb.org
 111flix.net
@@ -60,6 +60,7 @@ addonsfortheweebs.midnightignite.me
 adrama.app
 adultswim.com
 aegisub.org
+aether.bar
 aether.cx
 aether.ist
 aether.st
@@ -76,6 +77,7 @@ allthebestfights.com
 allwrestling24.com
 allyoucanwatch.net
 aloso.vercel.app
+amasian.tv
 amazon.com
 amberflix.xyz
 androidtv-guide.com
@@ -315,6 +317,7 @@ cinehd.app
 cinehd.vc
 cinejoy.pk
 cinejoy.to
+cinelet.com
 cinelite.st
 cinelite.xyz
 cinelove.live
@@ -394,6 +397,7 @@ dailymotion.com
 dailyscript.com
 damitv.st
 daoban.lol
+daoban.mom
 darkroom.film
 ddlbase.com
 ddlbase.net
@@ -429,6 +433,7 @@ dramacountdown.com
 dramaday.me
 dramafren.org
 dramahood.mom
+dramahq.to
 dramahq.tv
 dramanice.boo
 driftly.live
@@ -813,6 +818,7 @@ mkvdrama.net
 mlblive.net
 mmafull.com
 mmareplayall.com
+moana.st
 moanatv.lfmx.app
 moanatv.live
 modlist.in
@@ -970,6 +976,7 @@ pantyflix.com
 paste.to
 pawflix.foo.ng
 peestream.in
+pengu.uk
 pflix.net
 phantomflix.net
 phi-phenomenon.org
@@ -1232,6 +1239,7 @@ streamsports99.ru
 streamsports99.su
 streamsports99.website
 streamtim.com
+streamultrashq.com
 streamvaults.ru
 streamwatch.online
 stremio-addons.net

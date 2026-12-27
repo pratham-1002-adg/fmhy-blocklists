@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1710
-! Updated: 2026-12-27 18:41:17 UTC
+! Total Rules: 1715
+! Updated: 2026-12-27 22:45:11 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -634,6 +634,7 @@
 ||freekino.net^
 ||freekoreanfont.com^
 ||freelibros.net^
+||frembed.blog^
 ||frembed.casa^
 ||frembed.surf^
 ||frembed.uno^
@@ -994,6 +995,7 @@
 ||megogo.net^
 ||meiji.filmarchives.jp^
 ||meionovels.com^
+||menasy.com^
 ||mes-aides.1jeune1solution.beta.gouv.fr^
 ||metroskop.cz^
 ||mfp666.blogspot.com^
@@ -1033,6 +1035,7 @@
 ||moviesnipipay.me^
 ||movio.club^
 ||movix.chat^
+||movix.ninja^
 ||movix.online^
 ||mp3indirdur.com.tr^
 ||mp3semti.com^
@@ -1203,6 +1206,7 @@
 ||psl.org.pk^
 ||pspkg.com^
 ||punkconpunk.blogspot.com^
+||purstream.bot^
 ||purstream.wiki^
 ||pypi.org^
 ||python.maateen.me^
@@ -1699,6 +1703,7 @@
 ||yummyanime.tv^
 ||yupmanga.com^
 ||z3.fm^
+||zagziv.com^
 ||zaluknij.cc^
 ||zdf.de^
 ||zerotaxjobs.com^
