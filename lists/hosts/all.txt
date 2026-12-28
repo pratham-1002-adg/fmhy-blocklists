@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7193
-# Updated: 2026-12-28 10:45:19 UTC
+# Total Rules: 7195
+# Updated: 2026-12-28 21:19:04 UTC
 
 006947976.xyz
 028426552.xyz
@@ -506,6 +506,7 @@ anisurge.lol
 anitaku.online
 anitrend.co
 anitube.in.ua
+anivault.co
 anivault.moe
 anivault.tv
 anivibe.live
@@ -2778,6 +2779,7 @@ heptaveegesimal.com
 hermes-agent.nousresearch.com
 hermetics.net
 hermetics.org
+hesgoal.team
 hetushu.com
 hexa.su
 hexar.io
