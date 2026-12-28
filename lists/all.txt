@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7186
-! Updated: 2026-12-28 02:37:12 UTC
+! Total Rules: 7193
+! Updated: 2026-12-28 10:45:19 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -115,6 +115,7 @@
 ||7plus.com.au^
 ||7reels.cc^
 ||7shows.st^
+||7stream.dpdns.org^
 ||80bee.com^
 ||84000.co^
 ||888dl.ps^
@@ -798,6 +799,7 @@
 ||bakabt.me^
 ||bakasu.org^
 ||baked.live^
+||baktov.com^
 ||balkandownload.org^
 ||bandadesenhada-pt.blogspot.com^
 ||bandcamp.com^
@@ -2808,6 +2810,7 @@
 ||hipstrumentals.com^
 ||histdoc.net^
 ||historicfilms.com^
+||histream.dpdns.org^
 ||hivex.stream^
 ||hkchengrex.com^
 ||hkmdb.com^
@@ -2835,6 +2838,7 @@
 ||hotfix.fun^
 ||hotflix.to^
 ||houdoku.org^
+||houseofquran.com^
 ||housetime.fm^
 ||hovercats.gg^
 ||howlongtoread.com^
@@ -3843,6 +3847,7 @@
 ||milkbox.zapto.org^
 ||milkie.cc^
 ||milkytracker.org^
+||mimo.mi.com^
 ||mindexpandingbooks.com^
 ||mindwtr.app^
 ||minecraftle.zachmanson.com^
@@ -3996,6 +4001,7 @@
 ||moviestowatch.top^
 ||movietomovie.com^
 ||moviezmad.co^
+||movigato.lol^
 ||movingimage.nls.uk^
 ||movio.club^
 ||movish.to^
@@ -7038,6 +7044,7 @@
 ||x1337x.cc^
 ||x1337x.eu^
 ||x1337x.ws^
+||xanime.me^
 ||xaudiopro.com^
 ||xcinema.ro^
 ||xconvert.com^

@@ -2,8 +2,8 @@
 ! Description: Non-English and regional piracy, streaming, and media portals.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 1715
-! Updated: 2026-12-28 02:37:12 UTC
+! Total Rules: 1716
+! Updated: 2026-12-28 10:45:19 UTC
 
 ||17db.pw^
 ||1flex.org^
@@ -236,6 +236,7 @@
 ||bajalogratis.com^
 ||bajeczki24.pl^
 ||bajins.com^
+||baktov.com^
 ||balkandownload.org^
 ||bandadesenhada-pt.blogspot.com^
 ||banglabook.org^

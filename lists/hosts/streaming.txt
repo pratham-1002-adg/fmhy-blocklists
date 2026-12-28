@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1579
-# Updated: 2026-12-28 02:37:12 UTC
+# Total Rules: 1583
+# Updated: 2026-12-28 10:45:19 UTC
 
 0xdb.org
 111flix.net
@@ -47,6 +47,7 @@
 7plus.com.au
 7reels.cc
 7shows.st
+7stream.dpdns.org
 90minutes.pro
 9animstv.to
 aaronperris.com
@@ -633,6 +634,7 @@ highdefdigest.com
 hinatatv.site
 hindmoviez.cafe
 historicfilms.com
+histream.dpdns.org
 hivex.stream
 hkmdb.com
 hollymoviehd.cc
@@ -854,6 +856,7 @@ moviesfoundonline.com
 moviesnipipay.me
 moviestowatch.top
 moviezmad.co
+movigato.lol
 movingimage.nls.uk
 movish.to
 movy.fyi
@@ -1543,6 +1546,7 @@ ww14.kissasian.com.lv
 wwv21.kissasian.com.lv
 www3.anikai.cc
 www4.fusionmovies.to
+xanime.me
 xdaforums.com
 xdmovies.com
 xtreme-wrestling-downloads.com
