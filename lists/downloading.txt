@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 158
-! Updated: 2026-12-29 03:52:28 UTC
+! Updated: 2026-12-29 11:56:58 UTC
 
 ||1024teradl.com^
 ||1ddl.org^

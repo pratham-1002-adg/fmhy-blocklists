@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 997
-# Updated: 2026-12-29 03:52:28 UTC
+# Updated: 2026-12-29 11:56:58 UTC
 
 1000flights.blogspot.com
 1001albumsgenerator.com

@@ -2,8 +2,8 @@
 # Description: AI scrapers, unsanctioned bot mirrors, model rippers, and jailbreaks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 308
-# Updated: 2026-12-29 03:52:28 UTC
+# Total Rules: 309
+# Updated: 2026-12-29 11:56:58 UTC
 
 acapella-extractor.com
 addons.mozilla.org
@@ -216,6 +216,7 @@ ondoku3.com
 onyx.app
 openai.fm
 openclaw.ai
+openface.co
 openlm.ai
 openml.org
 openrouter.ai

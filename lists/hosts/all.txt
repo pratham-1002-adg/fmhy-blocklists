@@ -2,8 +2,8 @@
 # Description: Complete merged and deduplicated rules from all FMHY categories.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources
-# Total Rules: 7195
-# Updated: 2026-12-29 03:52:28 UTC
+# Total Rules: 7202
+# Updated: 2026-12-29 11:56:58 UTC
 
 006947976.xyz
 028426552.xyz
@@ -525,7 +525,10 @@ anixohindi.cc
 anixtv.in
 anixtv.us.cc
 anixx.fun
+aniyan.ch
+aniyan.me
 aniyan.to
+aniyan.tv
 anizm.net
 anizone.to
 ankergames.net
@@ -3746,6 +3749,7 @@ marxists.org
 masasgames.com
 maslanka.app
 masonicshop.com
+masrawysat.com
 masswerk.at
 matchora.st
 matchora.to
@@ -4010,6 +4014,7 @@ movish.to
 movix.chat
 movix.ninja
 movix.online
+movix.taxi
 movy.fyi
 movy.pw
 movy.sc
@@ -4481,6 +4486,7 @@ openclaw.ai
 openculture.com
 openedition.org
 openedu.ru
+openface.co
 openflix.pro
 openfront.io
 openfront.wiki
@@ -6220,6 +6226,7 @@ theshfl.com
 theshowgrid.com
 thesilentlibrary.com
 thestorygraph.com
+thesubtitledb.org
 thetradersden.org
 thetvapp.plus
 thetvdb.com

@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1585
-# Updated: 2026-12-29 03:52:28 UTC
+# Total Rules: 1589
+# Updated: 2026-12-29 11:56:58 UTC
 
 0xdb.org
 111flix.net
@@ -192,7 +192,10 @@ anixo.online
 anixtv.in
 anixtv.us.cc
 anixx.fun
+aniyan.ch
+aniyan.me
 aniyan.to
+aniyan.tv
 anizone.to
 anton.likesyou.org
 anv.to
@@ -1330,6 +1333,7 @@ thepiratebay.org
 therokuchannel.roku.com
 theshowgrid.com
 thesilentlibrary.com
+thesubtitledb.org
 thetvapp.plus
 thetvdb.com
 thewiki.moe
