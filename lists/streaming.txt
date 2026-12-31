@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 1591
-! Updated: 2026-12-31 10:04:55 UTC
+! Updated: 2026-12-31 17:59:43 UTC
 
 ||0xdb.org^
 ||111flix.net^
