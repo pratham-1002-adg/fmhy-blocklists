@@ -2,8 +2,8 @@
 # Description: Music streaming, lossless downloads, rippers, podcasts, and audiobooks.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 997
-# Updated: 2026-12-31 02:53:13 UTC
+# Total Rules: 999
+# Updated: 2026-12-31 10:04:55 UTC
 
 1000flights.blogspot.com
 1001albumsgenerator.com
@@ -64,6 +64,7 @@ animethemes.moe
 aniplaylist.com
 anisongdb.com
 antra.hoshi.cfd
+antraverse.app
 anydecentmusic.com
 anything.rip
 aoty.prigoana.pw
@@ -465,6 +466,7 @@ measuringpolyphony.org
 mediux.pro
 meetinginmusic.blogspot.com
 meiro.elianiva.com
+melo.audio
 melondy.com
 metal-archives.com
 metal.iplay.ro

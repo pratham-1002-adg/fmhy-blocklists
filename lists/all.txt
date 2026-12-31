@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7202
-! Updated: 2026-12-31 02:53:13 UTC
+! Total Rules: 7206
+! Updated: 2026-12-31 10:04:55 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -89,6 +89,7 @@
 ||4khdhub.one^
 ||4kw.in^
 ||4movie.in^
+||4movie.sbs^
 ||4pda.to^
 ||4shared.com^
 ||5000best.com^
@@ -549,6 +550,7 @@
 ||antiqueradio.org^
 ||anton.likesyou.org^
 ||antra.hoshi.cfd^
+||antraverse.app^
 ||anv.to^
 ||anx.anxcye.com^
 ||any.do^
@@ -1531,6 +1533,7 @@
 ||danet.vn^
 ||danstore-ms.vercel.app^
 ||danstore.kavangi.co.ke^
+||daoban.live^
 ||daoban.lol^
 ||daoban.mom^
 ||darkbooks.org^
@@ -3801,6 +3804,7 @@
 ||meiji.filmarchives.jp^
 ||meionovels.com^
 ||meiro.elianiva.com^
+||melo.audio^
 ||melo.tngl.sh^
 ||melondy.com^
 ||memorizeearth.com^
