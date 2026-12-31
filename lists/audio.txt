@@ -3,7 +3,7 @@
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
 ! Total Rules: 997
-! Updated: 2026-12-30 22:17:05 UTC
+! Updated: 2026-12-31 02:53:13 UTC
 
 ||1000flights.blogspot.com^
 ||1001albumsgenerator.com^
