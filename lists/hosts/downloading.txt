@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 159
-# Updated: 2027-01-01 12:04:40 UTC
+# Updated: 2027-01-01 20:13:49 UTC
 
 1024teradl.com
 1ddl.org
