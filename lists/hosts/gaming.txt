@@ -2,8 +2,8 @@
 # Description: Pirated games, ROMs, ISOs, game repacks, cracks, and emulators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1124
-# Updated: 2027-01-01 03:53:45 UTC
+# Total Rules: 1125
+# Updated: 2027-01-01 12:04:40 UTC
 
 0x00-8191.com
 18xx.games
@@ -942,6 +942,7 @@ sr.ht
 srb2.org
 ssega.com
 starshine-legacy.starstable.com
+stats.uptimerobot.com
 statt-land-song.ch
 status.axekin.com
 steamgg.net

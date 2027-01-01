@@ -2,8 +2,8 @@
 ! Description: Complete merged and deduplicated rules from all FMHY categories.
 ! Syntax: AdGuard / Adblock Plus (||domain^)
 ! Generated automatically from FMHY upstream sources (Accumulative)
-! Total Rules: 7206
-! Updated: 2027-01-01 03:53:45 UTC
+! Total Rules: 7210
+! Updated: 2027-01-01 12:04:40 UTC
 
 ||006947976.xyz^
 ||028426552.xyz^
@@ -3614,6 +3614,7 @@
 ||lunarx.cz^
 ||lunarx.to^
 ||lupiteam.net^
+||lurker.chat^
 ||luso-poemas.net^
 ||lykos.ai^
 ||lyramusic.app^
@@ -5274,6 +5275,7 @@
 ||ridomovies.is^
 ||riffle.studio^
 ||rikka-ai.com^
+||ring-channel-tv.emergent.host^
 ||rinse.fm^
 ||riplet.cc^
 ||rips.cc^
@@ -5870,6 +5872,7 @@
 ||starshine-legacy.starstable.com^
 ||start.litt.ly^
 ||stats.fm^
+||stats.uptimerobot.com^
 ||statt-land-song.ch^
 ||status.animaxanime.dpdns.org^
 ||status.axekin.com^
@@ -6816,6 +6819,7 @@
 ||watchanimez.me^
 ||watched.cx^
 ||watchfooty.st^
+||watchly.bz^
 ||watchly.mom^
 ||watchorbit.me^
 ||watchott.org^

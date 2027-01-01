@@ -2,8 +2,8 @@
 # Description: Movies, TV shows, anime, cartoon, sports streaming, and video aggregators.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 1591
-# Updated: 2027-01-01 03:53:45 UTC
+# Total Rules: 1593
+# Updated: 2027-01-01 12:04:40 UTC
 
 0xdb.org
 111flix.net
@@ -1098,6 +1098,7 @@ retrostrange.com
 revoldiv.com
 ridomovie.to
 ridomovies.is
+ring-channel-tv.emergent.host
 rips.cc
 rivestream.app
 rivestream.cz
@@ -1484,6 +1485,7 @@ watch.versusmedia.com
 watchanimez.me
 watched.cx
 watchfooty.st
+watchly.bz
 watchly.mom
 watchorbit.me
 watchott.org

@@ -2,8 +2,8 @@
 # Description: Direct download (DDL) portals, file lockers, premium debrid services.
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
-# Total Rules: 158
-# Updated: 2027-01-01 03:53:45 UTC
+# Total Rules: 159
+# Updated: 2027-01-01 12:04:40 UTC
 
 1024teradl.com
 1ddl.org
@@ -64,6 +64,7 @@ libera.chat
 lo4d.com
 log.rlsbb.ru
 lrepacks.net
+lurker.chat
 majorgeeks.com
 matrix.to
 max-rls.com
