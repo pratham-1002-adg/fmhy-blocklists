@@ -3,7 +3,7 @@
 # Syntax: Plain Domain / Hosts (personalDNSfilter, Pi-hole)
 # Generated automatically from FMHY upstream sources (Accumulative)
 # Total Rules: 108
-# Updated: 2027-01-01 20:13:49 UTC
+# Updated: 2027-01-02 01:25:03 UTC
 
 0mag.net
 1337x-status.org
